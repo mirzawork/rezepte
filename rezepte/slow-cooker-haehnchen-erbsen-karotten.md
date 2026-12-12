@@ -1,0 +1,70 @@
+---
+titel: "Slow-Cooker Hähnchen mit Erbsen, Karotten und Bratensoße"
+original_titel: "Slow-Cooker Hähnchen mit Erbsen, Karotten und Bratensoße"
+slug: "slow-cooker-haehnchen-erbsen-karotten"
+kategorie: "Hauptspeise"
+tags:
+  - haehnchen
+  - slow-cooker
+  - comfort-food
+  - einfach
+portionen: "4"
+vorbereitungszeit_min: 15
+kochzeit_min: 240
+gesamtzeit_min: 255
+kalorien_pro_portion: null
+eiweiss_g: null
+kohlenhydrate_g: null
+fett_g: null
+bild: "Bilder/slow-cooker-haehnchen-erbsen-karotten.jpg"
+bild_drive_id: "1v7Bs-TBNoGF4S9lJLMNo8n0tdCksBDEg"
+bild_typ: "original"
+quelle_url: "https://prijatno.ai.studio/"
+quelle_plattform: "prijatno.ai.studio"
+hinzugefuegt: "2026-12-12"
+anpassungen: "Keine"
+---
+
+# Slow-Cooker Hähnchen mit Erbsen, Karotten und Bratensoße
+
+![Slow-Cooker Hähnchen mit Erbsen, Karotten und Bratensoße](Bilder/slow-cooker-haehnchen-erbsen-karotten.jpg)
+
+*Ein zartes, herzerwärmendes Wohlfühlessen mit saftigem Hähnchen, süßen Karotten und Erbsen in einer reichhaltigen Soße, serviert auf cremigem Kartoffelbrei.*
+
+| Eigenschaft | Details |
+| :--- | :--- |
+| **Kategorie** | Hauptspeise |
+| **Tags** | `#haehnchen` `#slow-cooker` `#comfort-food` `#einfach` |
+| **Portionen** | 4 |
+| **Vorbereitung** | 15 Min. |
+| **Kochzeit** | 240 Min. |
+| **Gesamtzeit** | 255 Min. |
+| **Quelle** | [prijatno.ai.studio](https://prijatno.ai.studio/) |
+| **Bild in Drive** | [slow-cooker-haehnchen-erbsen-karotten.jpg](https://drive.google.com/file/d/1v7Bs-TBNoGF4S9lJLMNo8n0tdCksBDEg/view) |
+
+---
+
+## Zutaten
+
+- **800 g** Hähnchenbrustfilets
+- **3** Karotten *(geschält und in Scheiben geschnitten)*
+- **200 g** Erbsen *(tiefgekühlt)*
+- **400 ml** Hühnerbrühe
+- **1** Zwiebel *(fein gewürfelt)*
+- **2 Zehen** Knoblauch *(gepresst)*
+- **2 EL** Speisestärke *(zum Binden der Soße)*
+- **30 g** Butter
+- **1 TL** Thymian *(getrocknet)*
+- **1 Prise** Salz und Pfeffer *(nach Geschmack)*
+
+---
+
+## Zubereitung
+
+
+---
+
+## Serviervorschläge & Tipps
+
+- **Tipp:** Am besten auf einer Portion frisch gestampftem Kartoffelbrei servieren, um die reichhaltige Soße perfekt aufzunehmen.
+- **Anpassungen:** Keine

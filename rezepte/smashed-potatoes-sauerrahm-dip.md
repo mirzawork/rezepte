@@ -1,0 +1,72 @@
+---
+titel: "Smashed Potatoes mit Sauerrahm-Dip"
+original_titel: "Smashed Potatoes mit Sauerrahm-Dip"
+slug: "smashed-potatoes-sauerrahm-dip"
+kategorie: "Snack"
+tags:
+  - vegetarisch
+  - kartoffeln
+  - ofengericht
+  - snack
+  - beilage
+portionen: "4"
+vorbereitungszeit_min: 15
+kochzeit_min: 55
+gesamtzeit_min: 70
+kalorien_pro_portion: null
+eiweiss_g: null
+kohlenhydrate_g: null
+fett_g: null
+bild: "Bilder/smashed-potatoes-sauerrahm-dip.jpg"
+bild_drive_id: "1qYJaSpkYt5XCBfh38NrfvLYKnlV5iE80"
+bild_typ: "original"
+quelle_url: "https://prijatno.ai.studio/"
+quelle_plattform: "prijatno.ai.studio"
+hinzugefuegt: "2026-12-12"
+anpassungen: "Keine"
+---
+
+# Smashed Potatoes mit Sauerrahm-Dip
+
+![Smashed Potatoes mit Sauerrahm-Dip](Bilder/smashed-potatoes-sauerrahm-dip.jpg)
+
+*Außen herrlich knusprige und innen wunderbar weiche Quetschkartoffeln, verfeinert mit Kräuterbutter und serviert mit einem cremigen Sauerrahm-Dip.*
+
+| Eigenschaft | Details |
+| :--- | :--- |
+| **Kategorie** | Snack |
+| **Tags** | `#vegetarisch` `#kartoffeln` `#ofengericht` `#snack` `#beilage` |
+| **Portionen** | 4 |
+| **Vorbereitung** | 15 Min. |
+| **Kochzeit** | 55 Min. |
+| **Gesamtzeit** | 70 Min. |
+| **Quelle** | [prijatno.ai.studio](https://prijatno.ai.studio/) |
+| **Bild in Drive** | [smashed-potatoes-sauerrahm-dip.jpg](https://drive.google.com/file/d/1qYJaSpkYt5XCBfh38NrfvLYKnlV5iE80/view) |
+
+---
+
+## Zutaten
+
+- **750 g** Kartoffeln (vorwiegend festkochend) *(10-12 kleine bis mittlere Knollen, mit Schale)*
+- **1 EL** Olivenöl *(zum Beträufeln und Bepinseln)*
+- **1 Prise** Salz *(nach Geschmack)*
+- **1 Prise** Schwarzer Pfeffer *(frisch gemahlen)*
+- **2 EL** Butter *(zerlassen)*
+- **2,5 EL** Petersilie *(fein gehackt (gerne auch andere Kräuter))*
+- **1 Zehe** Knoblauch *(fein gehackt (optional))*
+- **1 Prise** Fleur de Sel *(zum Bestreuen (optional))*
+- **125 g** Sauerrahm *(15 % Fett (saure Sahne))*
+- **2 EL** Frische Kräuter *(z. B. Petersilie, Schnittlauch, Oregano, Thymian)*
+- **1 TL** Zitronensaft *(optional)*
+
+---
+
+## Zubereitung
+
+
+---
+
+## Serviervorschläge & Tipps
+
+- **Tipp:** Die Smashed Potatoes lassen sich nach Belieben würzen, z. B. mit Rosmarin oder Thymian. Wer einen feinen Knoblauchgeschmack bevorzugt, kann Knoblauch vorab in etwas Olivenöl einlegen, um es zu aromatisieren, oder die Kartoffeln erst gegen Ende der Backzeit damit bepinseln. Nach dem Kochen können die Kartoffeln alternativ auch auf einer Grillplatte knusprig angebraten werden.
+- **Anpassungen:** Keine
