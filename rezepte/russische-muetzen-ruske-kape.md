@@ -23,7 +23,7 @@ kohlenhydrate_g: null
 fett_g: null
 bild: "Bilder/russische-muetzen-ruske-kape.jpg"
 bild_drive_id: "16knNsDXLaxKwM-NeKtTaCsHBSogk7No_"
-bild_typ: "thumbnail"
+bild_typ: "web-aehnlich"
 quelle_url: "https://vm.tiktok.com/ZN8Xdkxps/"
 quelle_plattform: "TikTok (Mirisi doma)"
 hinzugefuegt: "2026-12-12"
