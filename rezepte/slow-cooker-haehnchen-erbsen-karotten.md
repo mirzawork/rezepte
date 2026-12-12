@@ -61,6 +61,10 @@ anpassungen: "Keine"
 
 ## Zubereitung
 
+1. **Vorbereitung (5 Min.):** Hähnchenbrust in mundgerechte Stücke schneiden und mit Salz und Pfeffer würzen.
+2. **In den Slow Cooker geben (5 Min.):** Hähnchen, Karotten, Zwiebeln, Knoblauch und Thymian in den Slow Cooker geben. Mit der Hühnerbrühe übergießen.
+3. **Garen (240 Min.):** Alles auf niedriger Stufe für ca. 4 Stunden garen, bis das Fleisch zart ist.
+4. **Soße binden (10 Min.):** Speisestärke mit etwas kaltem Wasser glattrühren und kurz vor Ende der Garzeit zusammen mit den Erbsen unterrühren, bis die Soße andickt.
 
 ---
 

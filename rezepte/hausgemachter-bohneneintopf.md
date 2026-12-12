@@ -63,6 +63,10 @@ anpassungen: "Geräucherten Schweinespeck durch geräuchertes Rindfleisch (Suho 
 
 ## Zubereitung
 
+1. **Bohnen vorbereiten (10 Min.):** Bohnen über Nacht einweichen. Am nächsten Tag 5-10 Minuten vorkochen, die Flüssigkeit abgießen und den Schaum entfernen.
+2. **Gemüse und Rauchfleisch anbraten (10 Min.):** Zwiebeln, 2 Karotten, Sellerie und Petersilienwurzel fein hacken. Im gereinigten Topf mit Öl andünsten. Rauchfleisch- bzw. Putenbacon-Würfel hinzufügen und kurz mitbraten.
+3. **Eintopf kochen (60 Min.):** Gekochte Bohnen zum Gemüse geben, mit 2-3 Litern Wasser aufgießen und für etwa eine Stunde köcheln lassen.
+4. **Finale Zutaten hinzufügen (60 Min.):** Nach einer Stunde die restlichen Zwiebeln, Karottenscheiben, gehackte Petersilie, die in Scheiben geschnittenen Geflügel-/Rinderwurstscheiben sowie Gewürze (Paprika, Vegeta, Lorbeerblätter) hinzufügen. Mit restlichem Wasser auffüllen.
 
 ---
 

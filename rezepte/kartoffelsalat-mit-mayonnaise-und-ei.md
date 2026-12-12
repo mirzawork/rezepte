@@ -63,6 +63,11 @@ anpassungen: "Keine"
 
 ## Zubereitung
 
+1. **Kartoffeln und Eier kochen (25 Min.):** Die Kartoffeln gründlich waschen und in ausreichend kochendem Salzwasser ca. 20–25 Minuten gar kochen. Zeitgleich die Eier in kochendem Wasser ca. 8–9 Minuten hart kochen, anschließend kalt abschrecken und abkühlen lassen.
+2. **Kartoffeln pellen und marinieren (10 Min.):** Die noch warmen Kartoffeln abgießen, kurz ausdampfen lassen, pellen und in ca. 0,5 cm dicke Scheiben schneiden. Die Zwiebel sehr fein würfeln. Die warmen Kartoffelscheiben mit den Zwiebelwürfeln und der warmen Gemüsebrühe beträufeln und ca. 10 Minuten durchziehen lassen, damit die Brühe vollständig aufgesaugt wird.
+3. **Dressing anrühren:** Mayonnaise, Gurkenwasser, Senf, Salz und frisch gemahlenen Pfeffer in einer Schüssel zu einem glatten Dressing verrühren.
+4. **Zutaten vermengen:** Die Gewürzgurken fein würfeln. Die hartgekochten Eier pellen und in mundgerechte Stücke schneiden. Eier, Gurkenwürfel und das vorbereitete Dressing vorsichtig unter die Kartoffeln heben, sodass die Scheiben nicht zerbrechen.
+5. **Durchziehen lassen und servieren (30 Min.):** Den Kartoffelsalat mindestens 30 Minuten bei Zimmertemperatur oder im Kühlschrank ziehen lassen. Vor dem Anrichten nochmals mit Salz, Pfeffer oder etwas Gurkenwasser abschmecken und mit frischem Schnittlauch garniert servieren.
 
 ---
 

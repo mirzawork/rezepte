@@ -65,6 +65,11 @@ anpassungen: "Keine"
 
 ## Zubereitung
 
+1. **Vorbereitung:** Spinat waschen und gut abtropfen lassen. Zwiebeln klein schneiden, Gemüsebrühe vorbereiten und Hähnchenbrust in kleine Stücke schneiden.
+2. **Pasta kochen (10 Min.):** Spaghetti nach Packungsanweisung al dente kochen.
+3. **Hähnchen braten (5 Min.):** In einer großen Pfanne Öl erhitzen und die Hähnchenstücke anbraten, dann aus der Pfanne nehmen und beiseite stellen.
+4. **Sauce zubereiten (5 Min.):** Zwiebeln in der gleichen Pfanne glasig dünsten. Spinat nach und nach hinzufügen, bis er zusammenfällt. Knoblauch pressen, Frischkäse einrühren und mit Brühe aufgießen. Mit Salz, Pfeffer und Muskat abschmecken.
+5. **Finalisieren:** Optional Cherrytomaten kurz mitköcheln. Zum Schluss Spaghetti und Hähnchenbrust unterheben und servieren.
 
 ---
 

@@ -63,6 +63,11 @@ anpassungen: "Keine"
 
 ## Zubereitung
 
+1. **Kartoffeln kochen (25 Min.):** Die Kartoffeln gründlich waschen (die Schale bleibt dran) und für rund 25 Minuten in reichlich Wasser kochen, bis sie gar sind. Sollten die Kartoffeln unterschiedlich groß sein, kleinere Exemplare 5 Minuten später in den Topf geben.
+2. **Kartoffeln zerdrücken und würzen:** Den Backofen auf 180 °C Heißluft (oder 200 °C Ober-/Unterhitze) vorheizen. Ein mit Backpapier belegtes Blech leicht mit Olivenöl beträufeln. Die Kartoffeln darauf verteilen und mit einem Kartoffelstampfer, Topfboden oder flachen Glas vorsichtig andrücken, sodass sie aufplatzen, aber nicht völlig zerfallen. Jeden Erdapfel mit Olivenöl bepinseln, salzen und pfeffern.
+3. **Erstes Backen & Kräuterbutter vorbereiten (18 Min.):** Die Kartoffeln im vorgeheizten Ofen für 15-20 Minuten backen, bis sie eine leicht goldene Farbe annehmen. Währenddessen die Petersilie und optional den Knoblauch fein hacken und mit der zerlassenen Butter verrühren. Etwas Petersilie zum späteren Garnieren beiseitelegen.
+4. **Butter auftragen und knusprig backen (10 Min.):** Das Blech kurz aus dem Ofen nehmen und die Kartoffeln mit der Kräuter-Knoblauch-Butter bepinseln. Für weitere ca. 10 Minuten knusprig backen. (Achtung: Knoblauch neigt bei längerer Backzeit dazu, bitter zu werden.)
+5. **Dip zubereiten und servieren:** Für den Dip den Sauerrahm mit den gehackten Kräutern, Zitronensaft, Salz und Pfeffer gut verrühren. Die heißen Smashed Potatoes nach Belieben mit der restlichen Petersilie und Fleur de Sel bestreuen und zusammen mit dem Sauerrahm-Dip servieren.
 
 ---
 

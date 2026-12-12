@@ -8,7 +8,7 @@ tags:
   - backen
   - bunt
   - dessert
-portionen: "4"
+portionen: "12"
 vorbereitungszeit_min: 60
 kochzeit_min: 20
 gesamtzeit_min: 80
@@ -35,7 +35,7 @@ anpassungen: "Keine"
 | :--- | :--- |
 | **Kategorie** | Kuchen & Gebäck |
 | **Tags** | `#torte` `#backen` `#bunt` `#dessert` |
-| **Portionen** | 4 |
+| **Portionen** | 12 |
 | **Vorbereitung** | 60 Min. |
 | **Kochzeit** | 20 Min. |
 | **Gesamtzeit** | 80 Min. |
@@ -72,6 +72,12 @@ anpassungen: "Keine"
 
 ## Zubereitung
 
+1. **Fruchtfüllung (2 Min.):** Beeren, Kirschen und Zucker erhitzen, bis Saft austritt. Stärke in Wasser auflösen, unterrühren und 1-2 Minuten andicken lassen. Kalt stellen.
+2. **Tortenböden zubereiten (8 Min.):** Eier, Zucker, Vanillinzucker und Salz 6-8 Minuten schaumig schlagen. Öl und Milch unterrühren, dann das gesiebte Mehl mit Backpulver unterheben.
+3. **Backen (20 Min.):** Teig dritteln, einfärben und in 20cm Formen bei 150-160°C ca. 18-20 Minuten backen.
+4. **Creme herstellen:** Sahne mit Puderzucker und Kremfix steif schlagen. Mascarpone mit Vanille glatt rühren und beides vorsichtig mischen.
+5. **Ganache zubereiten:** Heiße Sahne über die weiße Schokolade gießen, rühren bis geschmolzen. Mit blauer Lebensmittelfarbe färben und abkühlen lassen.
+6. **Torte schichten (60 Min.):** Böden mit Cremereifen und Fruchtfüllung schichten. Torte kühlen, dann mit Ganache einstreichen.
 
 ---
 

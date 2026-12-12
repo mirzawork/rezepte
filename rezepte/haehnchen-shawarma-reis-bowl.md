@@ -83,6 +83,11 @@ anpassungen: "Tassen-Angaben (Cups) ins metrische System (g / ml) umgerechnet"
 
 ## Zubereitung
 
+1. **Hähnchen marinieren (30 Min.):** Hähnchen mit Zitronensaft, den Shawarma-Gewürzen und einem Schuss Olivenöl vermengen. Mindestens 30 Minuten marinieren.
+2. **Reis zubereiten (20 Min.):** Butter in einem Topf schmelzen, Zwiebeln glasig dünsten. Knoblauch und Gewürze hinzufügen. Reis kurz mit anrösten. Mit Brühe aufgießen, aufkochen und abgedeckt bei niedriger Hitze garen. Anschließend ruhen lassen und auflockern.
+3. **Hähnchen garen (18 Min.):** Heißluftfritteuse auf 195°C vorheizen und Hähnchen ca. 16-18 Min. garen, dabei wenden. Alternativ in der Pfanne goldbraun anbraten. Vor dem Aufschneiden kurz ruhen lassen.
+4. **Salat und Sauce (5 Min.):** Alle Salatzutaten vermengen. Zutaten für die Sauce mit etwas Wasser glatt rühren.
+5. **Anrichten:** Reis auf Schüsseln verteilen, mit Hähnchen, Salat und Sauce toppen. Nach Belieben mit gerösteten Pinienkernen garnieren.
 
 ---
 

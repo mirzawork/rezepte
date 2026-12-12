@@ -61,6 +61,11 @@ anpassungen: "Keine"
 
 ## Zubereitung
 
+1. **Dampfl ansetzen (15 Min.):** Einen Teil der lauwarmen Milch mit der Hefe verrühren, etwas Mehl dazugeben, bis die Mischung leicht bindet, und an einem warmen Ort 15 Min. gehen lassen.
+2. **Teig kneten (30 Min.):** Abwechselnd das restliche Mehl und die Milch sowie Wasser, Öl und Salz zum Dampfl geben. Alles zu einem festen Brotteig verkneten (am besten mit der Küchenmaschine). Den Teig mit Mehl bestäuben und weitere 30 Min. an einem warmen Ort gehen lassen.
+3. **Teigfladen formen (20 Min.):** Aus dem Teig ca. 1,5 cm hohe, runde Teigfladen formen, dabei den Rand etwas höher lassen. Die Fladen mit etwas Öl bestreichen und nochmals 20 Min. ruhen lassen.
+4. **Langos frittieren (2 Min.):** In einer Pfanne fingerhoch Öl erhitzen und die Teigfladen von beiden Seiten ca. 2 Minuten goldbraun ausbacken. Auf Küchenpapier abtropfen lassen.
+5. **Sauce zubereiten:** Sauerrahm, Salz und Knoblauch glatt rühren und die noch heißen Langos damit bestreichen.
 
 ---
 

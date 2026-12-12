@@ -9,7 +9,7 @@ tags:
   - gesund
   - vegan
   - schnell
-portionen: "4"
+portionen: "2"
 vorbereitungszeit_min: 10
 kochzeit_min: 240
 gesamtzeit_min: 250
@@ -36,7 +36,7 @@ anpassungen: "Keine"
 | :--- | :--- |
 | **Kategorie** | Dessert |
 | **Tags** | `#bananen` `#eis` `#gesund` `#vegan` `#schnell` |
-| **Portionen** | 4 |
+| **Portionen** | 2 |
 | **Vorbereitung** | 10 Min. |
 | **Kochzeit** | 240 Min. |
 | **Gesamtzeit** | 250 Min. |
@@ -56,6 +56,11 @@ anpassungen: "Keine"
 
 ## Zubereitung
 
+1. **Vorbereitung:** Die Bananen schälen, in der Mitte durchschneiden und die Stücke dann noch einmal halbieren.
+2. **Bananen-Sandwich:** Ein Bananenstück mit Erdnussmus bestreichen. Einen Eisstiel in das Bananenstück stecken und mit einem weiteren Bananenstück wie ein Sandwich verschließen.
+3. **Einfrieren (240 Min.):** Die Bananen-Sandwiches für mindestens 4 Stunden in das Gefrierfach legen.
+4. **Schokoladenmantel (5 Min.):** Zartbitterschokolade schmelzen und die fein gehackten Erdnüsse unterrühren.
+5. **Vollendung (5 Min.):** Die gefrorenen Bananenstücke in die flüssige Schokolade tauchen und kurz fest werden lassen.
 
 ---
 

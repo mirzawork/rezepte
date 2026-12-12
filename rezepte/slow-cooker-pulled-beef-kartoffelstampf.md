@@ -62,6 +62,10 @@ anpassungen: "Keine"
 
 ## Zubereitung
 
+1. **Fleisch vorbereiten (10 Min.):** Das Rindfleisch mit Salz und Pfeffer würzen und kurz in einer Pfanne von allen Seiten scharf anbraten, dann in den Slow Cooker geben.
+2. **Schmoren (480 Min.):** Zwiebeln, Knoblauch, Rinderfond, Tomatenmark und Worcestershiresauce in den Slow Cooker geben. Auf niedriger Stufe für 8 Stunden garen lassen.
+3. **Pulled Beef fertigstellen (5 Min.):** Das Fleisch nach Ende der Garzeit mit zwei Gabeln zerzupfen, bis die gewünschte Konsistenz erreicht ist.
+4. **Kartoffelstampf (20 Min.):** Kartoffeln schälen, in Salzwasser weich kochen, abgießen und stampfen. Butter, Sahne und den geriebenen Käse unterrühren, bis alles schön cremig ist.
 
 ---
 

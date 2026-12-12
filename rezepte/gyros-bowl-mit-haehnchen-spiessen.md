@@ -10,7 +10,7 @@ tags:
   - tzatziki
   - griechisch
   - schnell
-portionen: "4"
+portionen: "3"
 vorbereitungszeit_min: 30
 kochzeit_min: 40
 gesamtzeit_min: 70
@@ -37,7 +37,7 @@ anpassungen: "Keine"
 | :--- | :--- |
 | **Kategorie** | Hauptspeise |
 | **Tags** | `#gyros` `#bowl` `#haehnchen` `#tzatziki` `#griechisch` `#schnell` |
-| **Portionen** | 4 |
+| **Portionen** | 3 |
 | **Vorbereitung** | 30 Min. |
 | **Kochzeit** | 40 Min. |
 | **Gesamtzeit** | 70 Min. |
@@ -75,6 +75,10 @@ anpassungen: "Keine"
 
 ## Zubereitung
 
+1. **Hähnchen marinieren (120 Min.):** Joghurt, Olivenöl, Knoblauch und Gewürze verrühren. Hähnchen in 3–4 cm Würfel schneiden, mit der Marinade vermengen und mind. 2 Stunden ziehen lassen.
+2. **Kartoffeln vorbereiten:** Ofen auf 220 °C vorheizen. Kartoffeln würfeln, mit Öl und Gewürzen mischen und auf einem Blech verteilen.
+3. **Backen (40 Min.):** Kartoffeln ca. 35–40 Minuten backen (nach 20 Min. wenden). Hähnchen auf Spieße stecken und nach 15 Minuten Backzeit der Kartoffeln mit in den Ofen geben (ca. 15–18 Min).
+4. **Tzatziki und Salat:** Gurke auspressen und mit Joghurt, Knoblauch, Öl und Gewürzen mischen. Gemüse für den Salat kleinschneiden.
 
 ---
 

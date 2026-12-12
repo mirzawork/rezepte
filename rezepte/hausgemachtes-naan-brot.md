@@ -9,7 +9,7 @@ tags:
   - vegetarisch
   - einfach
   - beilage
-portionen: "4"
+portionen: "6"
 vorbereitungszeit_min: 15
 kochzeit_min: 20
 gesamtzeit_min: 35
@@ -36,7 +36,7 @@ anpassungen: "Keine"
 | :--- | :--- |
 | **Kategorie** | Beilage |
 | **Tags** | `#indisch` `#brot` `#vegetarisch` `#einfach` `#beilage` |
-| **Portionen** | 4 |
+| **Portionen** | 6 |
 | **Vorbereitung** | 15 Min. |
 | **Kochzeit** | 20 Min. |
 | **Gesamtzeit** | 35 Min. |
@@ -62,6 +62,12 @@ anpassungen: "Keine"
 
 ## Zubereitung
 
+1. **Hefe aktivieren (6 Min.):** Den Zucker und die Hefe in der warmen Milch auflösen und ca. 5-6 Minuten stehen lassen, bis die Mischung schäumt.
+2. **Teig kneten (10 Min.):** Mehl und Salz in einer Schüssel mischen. Die aktivierte Hefe, Öl, Joghurt und das Wasser hinzufügen und zu einem geschmeidigen Teig verkneten.
+3. **Gehen lassen (40 Min.):** Den Teig abdecken und an einem warmen Ort für etwa 30 bis 40 Minuten gehen lassen.
+4. **Formen (5 Min.):** Den Teig in 6 gleich große Stücke teilen, zu Kugeln formen und jede Kugel dünn ausrollen.
+5. **Backen (5 Min.):** Eine Pfanne mit etwas Öl bestreichen und bei mittlerer bis hoher Hitze die Fladen von beiden Seiten jeweils 2-3 Minuten goldbraun backen.
+6. **Veredeln (2 Min.):** Butter mit gehackter Petersilie vermengen und die fertigen Naan-Brote sofort damit bepinseln.
 
 ---
 

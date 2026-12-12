@@ -9,7 +9,7 @@ tags:
   - schnell
   - italienisch
   - hauptgericht
-portionen: "4"
+portionen: "6"
 vorbereitungszeit_min: 5
 kochzeit_min: 25
 gesamtzeit_min: 30
@@ -36,7 +36,7 @@ anpassungen: "Tassen-Angaben ins metrische System (ml / g) umgerechnet"
 | :--- | :--- |
 | **Kategorie** | Hauptspeise |
 | **Tags** | `#pasta` `#fisch` `#schnell` `#italienisch` `#hauptgericht` |
-| **Portionen** | 4 |
+| **Portionen** | 6 |
 | **Vorbereitung** | 5 Min. |
 | **Kochzeit** | 25 Min. |
 | **Gesamtzeit** | 30 Min. |
@@ -61,6 +61,11 @@ anpassungen: "Tassen-Angaben ins metrische System (ml / g) umgerechnet"
 
 ## Zubereitung
 
+1. **Pasta kochen und Sauce erwärmen (10 Min.):** Einen großen Topf mit gesalzenem Wasser zum Kochen bringen und die Pasta nach Packungsanweisung al dente garen. Parallel die Marinara-Sauce in einem kleinen Topf sanft erwärmen.
+2. **Aromen anbraten (5 Min.):** Währenddessen Olivenöl in einer großen Pfanne erhitzen. Den Knoblauch darin leicht goldbraun anbraten. Die Sardellenfilets hinzufügen und mit dem Kochlöffel zerdrücken, bis sie zerfallen. Anschließend die grob gehackten Kapern und die Chiliflocken dazugeben.
+3. **Pasta und Sauce vermengen (2 Min.):** Die gekochte Pasta direkt in die Pfanne geben und gut durchschwenken, sodass die Nudeln mit dem Würzöl überzogen sind. Die erwärmte Marinara-Sauce schöpfkellenweise unterheben, bis die Pasta gleichmäßig und leicht von der Sauce umhüllt ist.
+4. **Thunfisch unterheben (1 Min.):** Den Thunfisch samt dem enthaltenen Olivenöl über die Pasta geben. Vorsichtig unterheben, damit die Thunfischstücke nicht zu stark zerfallen.
+5. **Garnieren und servieren:** Mit frisch gehackter Petersilie bestreuen und sofort heiß servieren.
 
 ---
 

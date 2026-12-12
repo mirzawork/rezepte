@@ -61,6 +61,15 @@ anpassungen: "Keine"
 
 ## Zubereitung
 
+1. **Teig zubereiten:** Mehl, Salz und warmes Wasser in einer Schüssel zu einem glatten, geschmeidigen Teig verkneten.
+2. **Ruhezeit (20 Min.):** Den Teig in 2 Teile teilen, zu Kugeln formen und abgedeckt für 20 Minuten ruhen lassen.
+3. **Vorbereitung (10 Min.):** Die Kugeln etwas flach drücken, mit Öl bestreichen und weitere 10 Minuten ruhen lassen.
+4. **Füllung mischen:** In einer Schüssel Eier, Käse und Salz gut miteinander vermischen.
+5. **Teig ausziehen:** Auf einem bemehlten Tuch den Teig vorsichtig von der Mitte nach außen hin hauchdünn ausziehen, bis er fast transparent ist.
+6. **Füllen und Rollen:** Die Füllung an den Rändern verteilen und den Teig von beiden Seiten zur Mitte hin einrollen.
+7. **Formen:** Die Teigrollen in eine eingefettete runde Backform (Ø 32 cm) schneckenförmig von der Mitte ausgehend einlegen.
+8. **Backen (40 Min.):** Mit Öl bestreichen und im vorgeheizten Ofen bei 200°C goldgelb backen.
+9. **Finish (2 Min.):** Die Pita mit Butter und saurer Sahne bestreichen und für weitere 2 Minuten im Ofen kurz nachbacken.
 
 ---
 

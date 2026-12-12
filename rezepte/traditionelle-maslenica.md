@@ -59,6 +59,12 @@ anpassungen: "Keine"
 
 ## Zubereitung
 
+1. **Teig zubereiten (30 Min.):** Aus Mehl, Salz, Öl und lauwarmem Wasser einen geschmeidigen Teig kneten. Den Teig in drei Portionen (Jufke) teilen, leicht mit Öl bestreichen und etwa 30 Minuten ruhen lassen.
+2. **Füllung vorbereiten:** Während der Teig ruht, die Butter schmelzen und mit Öl und Sahne verrühren.
+3. **Teig ausrollen und dehnen:** Jede Teigkugel auf einer bemehlten Arbeitsfläche mit dem Nudelholz etwas ausrollen, mit der Butter-Sahne-Mischung beträufeln und vorsichtig mit den Händen so dünn wie möglich ausziehen.
+4. **Teig falten:** Den Teig von allen Seiten einschlagen, wobei jede neue Falte wieder mit der Butter-Sahne-Mischung bestrichen wird.
+5. **Schichten und Backen (40 Min.):** Die fertig gefalteten Teigschichten in eine eingefettete Backform schichten. Im vorgeheizten Ofen bei 220°C ca. 40 Minuten backen, bis sie goldbraun sind.
+6. **Finish:** Nach dem Backen die Maslenica wenden, um eine knusprige Kruste zu erhalten und überschüssiges Fett abtropfen zu lassen.
 
 ---
 

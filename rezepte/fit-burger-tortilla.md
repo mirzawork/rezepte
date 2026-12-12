@@ -8,7 +8,7 @@ tags:
   - low-calorie
   - proteinreich
   - schnell
-portionen: "4"
+portionen: "2"
 vorbereitungszeit_min: 10
 kochzeit_min: 10
 gesamtzeit_min: 20
@@ -35,7 +35,7 @@ anpassungen: "Keine"
 | :--- | :--- |
 | **Kategorie** | Hauptspeise |
 | **Tags** | `#burger` `#low-calorie` `#proteinreich` `#schnell` |
-| **Portionen** | 4 |
+| **Portionen** | 2 |
 | **Vorbereitung** | 10 Min. |
 | **Kochzeit** | 10 Min. |
 | **Gesamtzeit** | 20 Min. |
@@ -61,6 +61,12 @@ anpassungen: "Keine"
 
 ## Zubereitung
 
+1. **Fleisch vorbereiten:** Verteile jeweils 150g Rinderhackfleisch auf einer Tortilla und drücke es mit den Händen in einer dünnen Schicht bis fast zum Rand fest. Mit Salz, Pfeffer und Knoblauchpulver würzen.
+2. **Anbraten (5 Min.):** Die Tortilla mit der Fleischseite nach unten in eine gut erhitzte, beschichtete Pfanne legen. Braten, bis das Fleisch durchgegart und knusprig braun ist.
+3. **Käse schmelzen (2 Min.):** Die Tortilla wenden, den Käse auf dem Fleisch verteilen und kurz schmelzen lassen.
+4. **Belag hinzufügen:** Die Tomatenscheiben und die in dünne Ringe geschnittenen roten Zwiebeln auf dem Fleisch verteilen.
+5. **Sauce und Salat:** Für die Sauce den griechischen Joghurt mit Ketchup, Senf, Salz und Pfeffer vermischen. Die Sauce über das Gemüse geben und großzügig mit grünem Salat belegen.
+6. **Finalisieren (3 Min.):** Die Tortilla zusammenklappen und kurz von beiden Seiten in der Pfanne knusprig anbraten.
 
 ---
 

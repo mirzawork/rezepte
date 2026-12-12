@@ -67,6 +67,10 @@ anpassungen: "Keine"
 
 ## Zubereitung
 
+1. **Paprika vorbereiten:** Die Paprikaschoten waschen, die Deckel abschneiden und das Kerngehäuse vorsichtig entfernen.
+2. **Füllung zubereiten:** Das Hackfleisch mit Zwiebeln, Knoblauch, Petersilie, Paprikapulver, Pfeffer, Salz, Ei, 1 EL Vegeta und Reis gründlich vermengen. Die Paprika damit füllen.
+3. **Anbraten und Schmoren (50 Min.):** Die gefüllten Paprika im heißen Öl von allen Seiten kurz anbraten. Passierte Tomaten, Sellerieblatt, restliche Vegeta und etwas Wasser hinzufügen. Bei schwacher Hitze schmoren lassen.
+4. **Sauce binden:** Gegen Ende der Garzeit die in etwas Wasser aufgelöste Speisestärke einrühren, um die Sauce zu binden.
 
 ---
 

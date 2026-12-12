@@ -9,7 +9,7 @@ tags:
   - beilage
   - knoblauch
   - vegetarisch
-portionen: "4"
+portionen: "8"
 vorbereitungszeit_min: 30
 kochzeit_min: 6
 gesamtzeit_min: 36
@@ -36,7 +36,7 @@ anpassungen: "Keine"
 | :--- | :--- |
 | **Kategorie** | Beilage |
 | **Tags** | `#grillen` `#brot` `#beilage` `#knoblauch` `#vegetarisch` |
-| **Portionen** | 4 |
+| **Portionen** | 8 |
 | **Vorbereitung** | 30 Min. |
 | **Kochzeit** | 6 Min. |
 | **Gesamtzeit** | 36 Min. |
@@ -62,6 +62,12 @@ anpassungen: "Keine"
 
 ## Zubereitung
 
+1. **Teigherstellung (10 Min.):** Mehl, Wasser, Salz und Hefe verkneten. Dann das Olivenöl einarbeiten und so lange kneten, bis der Teig geschmeidig ist.
+2. **Reifezeit (720 Min.):** Den Teig dehnen und falten, rund auf Spannung schleifen und für 12–24 Stunden luftdicht verschlossen in einer leicht geölten Schüssel im Kühlschrank ruhen lassen.
+3. **Portionieren (60 Min.):** Den Teig in 8 Stücke teilen, rund schleifen und abgedeckt mit einem feuchten Tuch entspannen lassen.
+4. **Knoblauchbutter vorbereiten (5 Min.):** Schnittlauch/Petersilie und Knoblauch hacken. Die Butter im Topf schmelzen und mit den Kräutern, Knoblauch, Salz, Pfeffer und optional Chili kurz erhitzen.
+5. **Formen (5 Min.):** Den Teig auf einer bemehlten Arbeitsfläche zu Fladen drücken und leicht in die Länge ziehen.
+6. **Grillen (6 Min.):** Die Fladen mit Butter bestreichen, auf den vorgeheizten Grill (250–300 Grad) legen, die andere Seite ebenfalls bestreichen und jeweils 2–3 Minuten pro Seite grillen.
 
 ---
 

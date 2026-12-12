@@ -9,7 +9,7 @@ tags:
   - schmortopf
   - festessen
   - wintergericht
-portionen: "4"
+portionen: "6"
 vorbereitungszeit_min: 60
 kochzeit_min: 120
 gesamtzeit_min: 180
@@ -36,7 +36,7 @@ anpassungen: "Ohne Schweinefleisch: reines Rinderhackfleisch (oder Rind/Geflüge
 | :--- | :--- |
 | **Kategorie** | Hauptspeise |
 | **Tags** | `#balkan` `#sauerkraut` `#schmortopf` `#festessen` `#wintergericht` |
-| **Portionen** | 4 |
+| **Portionen** | 6 |
 | **Vorbereitung** | 60 Min. |
 | **Kochzeit** | 120 Min. |
 | **Gesamtzeit** | 180 Min. |
@@ -70,6 +70,18 @@ anpassungen: "Ohne Schweinefleisch: reines Rinderhackfleisch (oder Rind/Geflüge
 
 ## Zubereitung
 
+1. **Reis vorbereiten:** Reis gründlich waschen, bis das Wasser klar ist, und abtropfen lassen.
+2. **Gemüse zerkleinern:** Zwiebeln fein würfeln, Knoblauch fein hacken und Karotte in kleine Würfel schneiden.
+3. **Gemüse anschwitzen (7 Min.):** Zwiebeln in der Hälfte des Öls glasig dünsten, Knoblauch und Karotten kurz mitdünsten.
+4. **Reismischung zubereiten (2 Min.):** Tomatenmark unterrühren, Reis kurz mit anschwitzen, dann abkühlen lassen.
+5. **Füllung mischen (10 Min.):** Rinder- bzw. Geflügelhackfleisch, Gemüsemischung und Gewürze gründlich vermengen und ziehen lassen.
+6. **Sauerkraut vorbereiten:** Blätter vorsichtig lösen, bei Bedarf harte Rippen entfernen und kurz abspülen.
+7. **Sarma wickeln:** Füllung auf Sauerkrautblätter geben, Ränder einschlagen und zu festen Rouladen rollen.
+8. **Schmortopf vorbereiten:** Topfboden fetten und die Hälfte des losen Sauerkrauts darauf verteilen.
+9. **Sarma schichten:** Rouladen eng in den Topf setzen, ggf. geräuchertes Rindfleisch (Suho meso) oder Putenbacon zwischenlegen und mit restlichem Sauerkraut bedecken.
+10. **Angießen:** Lorbeerblätter hinzufügen und mit Brühe/Wasser knapp bedecken.
+11. **Schmoren (180 Min.):** Mit einem Teller beschweren, Deckel aufsetzen, aufkochen und sanft köcheln lassen.
+12. **Ruhen lassen (15 Min.):** Herd ausschalten und Sarma im geschlossenen Topf ziehen lassen.
 
 ---
 

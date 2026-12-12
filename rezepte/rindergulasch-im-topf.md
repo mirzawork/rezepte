@@ -8,7 +8,7 @@ tags:
   - hausmannskost
   - gulasch
   - eintopf
-portionen: "4"
+portionen: "8"
 vorbereitungszeit_min: 20
 kochzeit_min: 100
 gesamtzeit_min: 120
@@ -35,7 +35,7 @@ anpassungen: "Keine"
 | :--- | :--- |
 | **Kategorie** | Hauptspeise |
 | **Tags** | `#rindfleisch` `#hausmannskost` `#gulasch` `#eintopf` |
-| **Portionen** | 4 |
+| **Portionen** | 8 |
 | **Vorbereitung** | 20 Min. |
 | **Kochzeit** | 100 Min. |
 | **Gesamtzeit** | 120 Min. |
@@ -62,6 +62,10 @@ anpassungen: "Keine"
 
 ## Zubereitung
 
+1. **Basis vorbereiten:** Zwiebeln und Knoblauch sehr fein hacken oder zerkleinern. In einem Topf mit etwas Öl glasig dünsten, bei Bedarf einen Schuss Wasser hinzufügen, damit nichts ansetzt.
+2. **Anbraten und würzen:** Das Fleisch hinzufügen und kräftig anbraten, bis es rundherum Farbe angenommen hat. Mit Salz und Pfeffer würzen. Dann Vegeta, Petersilie und das Lorbeerblatt unterrühren.
+3. **Schmoren (50 Min.):** Die passierten Tomaten und das Wasser hinzugeben (der Flüssigkeitsspiegel sollte ca. 1-2 Fingerbreit über dem Fleisch stehen). Das Gulasch für ca. 40 bis 60 Minuten bei mittlerer Hitze schmoren lassen.
+4. **Binden und Fertigstellen (15 Min.):** Zum Schluss die Semmelbrösel unterrühren, um die Sauce zu binden, und das Gulasch weitere 10-15 Minuten köcheln lassen.
 
 ---
 
