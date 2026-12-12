@@ -1,8 +1,8 @@
 {
-  "name": "Rezepte-Sammlung",
-  "short_name": "Rezepte",
+  "name": "Rezepte! – Sammlung",
+  "short_name": "Rezepte!",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#fafafa",
-  "theme_color": "#111827"
+  "background_color": "#0B0F19",
+  "theme_color": "#0B0F19"
 }
