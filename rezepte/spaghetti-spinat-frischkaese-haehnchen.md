@@ -54,12 +54,14 @@ anpassungen: "Keine"
 - **400 ml** Gemüsebrühe *(Menge nach Bedarf)*
 - **1 TL** Öl
 - **4 Zehe** Knoblauchzehen *(gepresst)*
-- **1 Prise** Salz
-- **1 Prise** Pfeffer
-- **1 Prise** Muskat
 - **1 Prise** Speisestärke *(optional, zum Andicken)*
 - **1 Prise** Parmesan *(optional, gehobelt)*
 - **5** Cherrytomaten *(optional, halbiert)*
+
+### Gewürze
+- **1 Prise** Salz
+- **1 Prise** Pfeffer
+- **1 Prise** Muskat
 
 ---
 

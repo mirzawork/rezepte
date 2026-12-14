@@ -60,12 +60,14 @@ anpassungen: "Keine"
 - **200 ml** Gemüsebrühe
 - **2 TL** Senf
 - **40 ml** Essig
-- **1 TL** Salz
-- **1 Prise** Pfeffer
 - **2** Lachsfilets mit Haut
 - **1 Packung** Pflücksalat
 - **1 EL** Sprossen
 - **5 g** frischer Meerrettich (Kren), nach Belieben
+
+### Gewürze
+- **1 TL** Salz
+- **1 Prise** Pfeffer
 
 ---
 

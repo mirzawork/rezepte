@@ -51,20 +51,22 @@ anpassungen: "Schweineschmalz im Tortillateig durch Pflanzenöl ersetzt"
 - **250 g** Weizenmehl *(für die selbstgemachten Tortillas)*
 - **130 ml** Wasser *(lauwarm)*
 - **25 g** Pflanzenöl *(für den Teig und zum Braten)*
-- **1,5 TL** Salz *(für Teig und Fleisch)*
 - **350 g** Rindersteak (z. B. Ribeye oder Rumpsteak) *(in dünne Streifen geschnitten)*
 - **1** Rote Zwiebel *(in Streifen geschnitten)*
 - **1** Rote Paprika *(in Streifen geschnitten)*
-- **1** Chilischote *(fein gehackt)*
 - **2** Knoblauchzehen *(fein gehackt)*
 - **150 g** Schwarze Bohnen oder Kidneybohnen *(abgetropft)*
 - **100 g** Cheddar oder herzhafter Bergkäse *(grob gerieben)*
-- **1 TL** Kreuzkümmel (Cumin) *(gemahlen)*
-- **1 TL** Geräuchertes Paprikapulver
-- **0,5 TL** Schwarzer Pfeffer *(frisch gemahlen)*
 - **1 Bund** Frischer Koriander *(gehackt)*
 - **1** Limette *(Saft davon)*
 - **3 EL** Sauerrahm oder Schmand *(zum Bestreichen)*
+
+### Gewürze
+- **1,5 TL** Salz *(für Teig und Fleisch)*
+- **1** Chilischote *(fein gehackt)*
+- **1 TL** Kreuzkümmel (Cumin) *(gemahlen)*
+- **1 TL** Geräuchertes Paprikapulver
+- **0,5 TL** Schwarzer Pfeffer *(frisch gemahlen)*
 
 ---
 

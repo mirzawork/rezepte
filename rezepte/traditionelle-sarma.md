@@ -56,15 +56,17 @@ anpassungen: "Ohne Schweinefleisch: reines Rinderhackfleisch (oder Rind/Geflüge
 - **40 ml** Pflanzenöl *(z.B. Raps- oder Sonnenblumenöl)*
 - **80 g** Karotte
 - **12 g** Knoblauchzehen
+- **700 ml** Gemüsebrühe
+- **150 g** geräuchertes Rindfleisch (Suho meso) oder Putenbacon *(optional, für rauchiges Aroma)*
+- **1 TL** Neutrales Öl oder Ghee *(zum Topfausfetten, optional)*
+
+### Gewürze
 - **8 g** Paprikapulver edelsüß
 - **3 g** Paprikapulver rosenscharf
 - **2 TL** Salz
 - **1 TL** schwarzer Pfeffer *(frisch gemahlen)*
 - **1 TL** Majoran oder Oregano *(getrocknet)*
 - **3** Lorbeerblätter
-- **700 ml** Gemüsebrühe
-- **150 g** geräuchertes Rindfleisch (Suho meso) oder Putenbacon *(optional, für rauchiges Aroma)*
-- **1 TL** Neutrales Öl oder Ghee *(zum Topfausfetten, optional)*
 
 ---
 

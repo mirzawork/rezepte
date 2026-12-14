@@ -55,7 +55,6 @@ anpassungen: "Keine"
 - **1 EL** Zucker
 - **225 ml** Wasser
 - **450 g** Weizenmehl
-- **1 TL** Salz
 - **3 EL** Olivenöl
 - **4 EL** Hartweizengrieß *(zum Formen)*
 
@@ -65,14 +64,17 @@ anpassungen: "Keine"
 - **1 TL** Olivenöl
 - **25 g** Tomatenmark
 - **200 g** stückige Tomaten (Dose)
-- **¼ TL** Pul Biber oder Paprikapulver
-- **½ TL** getrockneter Oregano
-- **¼ TL** Salz und **1 Prise** Pfeffer
 
 ### Für den Belag
 - **90 g** Sardellenfilets in Öl, abgetropft
 - **4 EL** Kapern, abgetropft
 - **250 g** geriebener Mozzarella
+
+### Gewürze
+- **1 TL** Salz
+- **¼ TL** Pul Biber oder Paprikapulver
+- **½ TL** getrockneter Oregano
+- **¼ TL** Salz und **1 Prise** Pfeffer
 - **1 TL** getrockneter Oregano und **1 Prise** Pfeffer
 
 ---

@@ -59,8 +59,10 @@ anpassungen: "Keine"
 - **300 ml** Brühe (Gemüse-, Hühner- oder Rinderbrühe)
 - **120 ml** neutrales Pflanzenöl
 - **80 ml** Apfelessig
-- **1 Prise** geriebene Muskatnuss
 - **1 Prise** Zucker
+
+### Gewürze
+- **1 Prise** geriebene Muskatnuss
 - Salz und frisch gemahlener Pfeffer nach Geschmack
 
 ---

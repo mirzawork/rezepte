@@ -60,16 +60,18 @@ anpassungen: "Keine (Originalrezept ist bereits ohne Schweinefleisch, Gelatine u
 - **1 EL** frischer Ingwer, fein gehackt
 - **2** Knoblauchzehen, fein gehackt oder gepresst
 - **2 EL** Aprikosen- bzw. Marillenmarmelade *(alternativ Ananas- oder Pfirsichmarmelade)*
-- **1** rote Chilischote, fein gehackt *(oder Chiliflocken nach Geschmack)*
-- **1 TL** gemahlener Koriander
-- **1 TL** gemahlener Kreuzkümmel (Cumin)
-- **2 TL** Paprikapulver (edelsüß)
 - **360 ml** Hühnerbrühe
 - **2** große Karotten, in Scheiben geschnitten
 - **1 EL** Speisestärke (Maisstärke/Maizena) + ca. 2 EL kaltes Wasser zum Anrühren
 - Etwas Öl oder Ölspray zum Anbraten
-- Salz und frisch gemahlener schwarzer Pfeffer nach Geschmack
 - Frischer Koriander, gehackt (zum Garnieren)
+
+### Gewürze
+- **1** rote Chilischote, fein gehackt *(oder Chiliflocken nach Geschmack)*
+- **1 TL** gemahlener Koriander
+- **1 TL** gemahlener Kreuzkümmel (Cumin)
+- **2 TL** Paprikapulver (edelsüß)
+- Salz und frisch gemahlener schwarzer Pfeffer nach Geschmack
 
 ---
 

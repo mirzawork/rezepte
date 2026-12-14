@@ -56,11 +56,13 @@ anpassungen: "Keine (Originalrezept verwendet bereits Hähnchenfleisch und ist a
 - **2** Paprikaschoten, gewürfelt
 - **2 EL** frische Petersilie, gehackt
 - **2 EL** frischer Koriander, gehackt
-- **1 EL** mildes Currypulver
 - **3 EL** Sahne (Schlagobers / Double Cream)
 - **1 EL** (bzw. 2 TL) Weizenmehl
 - **500–700 ml** Hühnerbrühe (aus dem Kochsud des Hähnchens)
 - **2–3 EL** Sonnenblumenöl
+
+### Gewürze
+- **1 EL** mildes Currypulver
 - Salz und schwarzer Pfeffer nach Geschmack
 
 ---

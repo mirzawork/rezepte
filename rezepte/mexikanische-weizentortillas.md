@@ -51,10 +51,12 @@ anpassungen: "Original-Transkript aus dem Spanischen übersetzt und auf metrisch
 ## Zutaten
 
 - **ca. 600 g** Weizenmehl (entspricht 4 großen 350-ml-Tassen) + etwas Mehl zum Ausrollen
-- **½ EL** Salz
 - **½ EL** Backpulver
 - **8 EL** neutrales Pflanzenöl *(Faustregel aus dem Video: 2 EL Öl pro Tasse Mehl)* + etwas Öl zum Bestreichen
 - **ca. 300–380 ml** gut warmes Wasser *(so warm, dass man den Finger noch angenehm hineinhalten kann – nicht kochend; nach Bedarf schrittweise zugeben)*
+
+### Gewürze
+- **½ EL** Salz
 
 ---
 

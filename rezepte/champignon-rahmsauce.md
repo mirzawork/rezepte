@@ -58,6 +58,8 @@ anpassungen: "Keine"
 - **2 EL** gehackte Petersilie *(frisch oder TK)*
 - **1 EL** Frischkäse
 - **1 EL** Aceto Balsamico
+
+### Gewürze
 - Salz und frisch gemahlener Pfeffer
 
 ---

@@ -133,7 +133,7 @@ def write_bring_recipe_page(r: dict, out_dir: str):
         "@context": "https://schema.org",
         "@type": "Recipe",
         "name": r["titel"],
-        "author": {"@type": "Person", "name": "Rezepte-Sammlung"},
+        "author": {"@type": "Person", "name": "Mahlzeit!"},
         "image": [f"{site_base}/{r['img']}"],
         "recipeYield": r.get("portionen") or "4 Portionen",
         "recipeCategory": r.get("kategorie") or "Hauptspeise",
@@ -148,7 +148,8 @@ def write_bring_recipe_page(r: dict, out_dir: str):
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>{title_esc} – Rezepte</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+<title>{title_esc} – Mahlzeit!</title>
 <script type="application/ld+json">{ld_json}</script>
 <meta http-equiv="refresh" content="0; url=../#{slug_esc}" />
 </head>

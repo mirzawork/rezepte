@@ -49,15 +49,17 @@ anpassungen: "Keine"
 
 - **750 g** Kartoffeln (vorwiegend festkochend) *(10-12 kleine bis mittlere Knollen, mit Schale)*
 - **1 EL** Olivenöl *(zum Beträufeln und Bepinseln)*
-- **1 Prise** Salz *(nach Geschmack)*
-- **1 Prise** Schwarzer Pfeffer *(frisch gemahlen)*
 - **2 EL** Butter *(zerlassen)*
 - **2,5 EL** Petersilie *(fein gehackt (gerne auch andere Kräuter))*
 - **1 Zehe** Knoblauch *(fein gehackt (optional))*
-- **1 Prise** Fleur de Sel *(zum Bestreuen (optional))*
 - **125 g** Sauerrahm *(15 % Fett (saure Sahne))*
-- **2 EL** Frische Kräuter *(z. B. Petersilie, Schnittlauch, Oregano, Thymian)*
 - **1 TL** Zitronensaft *(optional)*
+
+### Gewürze
+- **1 Prise** Salz *(nach Geschmack)*
+- **1 Prise** Schwarzer Pfeffer *(frisch gemahlen)*
+- **1 Prise** Fleur de Sel *(zum Bestreuen (optional))*
+- **2 EL** Frische Kräuter *(z. B. Petersilie, Schnittlauch, Oregano, Thymian)*
 
 ---
 

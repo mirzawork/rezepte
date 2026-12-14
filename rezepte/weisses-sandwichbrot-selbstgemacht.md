@@ -55,9 +55,11 @@ anpassungen: "Alle US-Maße (cups, 350 °F, 8.5×4.5 inch) komplett ins metrisch
 - **1 EL** (ca. 9–10 g) Trockenhefe
 - **60 g** (¼ Cup) Butter, geschmolzen (+ etwas extra weiche Butter zum Bestreichen nach dem Backen)
 - **1** Ei
-- **2 TL** Salz
 - **625–690 g** (5–5½ Cups) Weizenmehl (Type 405 oder 550)
 - Etwas Öl für die Schüssel und zum Einfetten der Formen
+
+### Gewürze
+- **2 TL** Salz
 
 ---
 

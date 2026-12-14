@@ -56,8 +56,10 @@ anpassungen: "Keine"
 - **300 g** Crème fraîche
 - **2 EL** Mayonnaise
 - **1 Bund** frischer Schnittlauch, in feine Röllchen geschnitten
-- Salz und frisch gemahlener schwarzer Pfeffer
 - *(Zum Servieren)* frisches Baguette und knackiger Salat nach Wahl
+
+### Gewürze
+- Salz und frisch gemahlener schwarzer Pfeffer
 
 ---
 

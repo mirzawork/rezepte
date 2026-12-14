@@ -49,7 +49,6 @@ anpassungen: "Keine"
 
 - **500 g** Mehl
 - **10 g** Trockenhefe
-- **1 TL** Salz
 - **120 ml** Lauwarmes Wasser
 - **200 ml** Joghurt
 - **50 ml** Warme Milch
@@ -57,6 +56,9 @@ anpassungen: "Keine"
 - **2 EL** Öl
 - **30 g** Butter *(zum Bestreichen)*
 - **1 Bund** Frische Petersilie *(fein gehackt)*
+
+### Gewürze
+- **1 TL** Salz
 
 ---
 

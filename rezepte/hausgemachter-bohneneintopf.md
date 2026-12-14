@@ -53,11 +53,13 @@ anpassungen: "Geräucherten Schweinespeck durch geräuchertes Rindfleisch (Suho 
 - **150 g** geräuchertes Rindfleisch (Suho meso) oder Putenbacon, gewürfelt
 - **1** Wurst *(in Scheiben geschnitten)*
 - **6 EL** Tomatensauce oder Ajvar
+- **100 ml** Pflanzenöl
+- **5 Liter** Wasser *(gesamt inklusive zum Aufgießen)*
+
+### Gewürze
 - **2 EL** Gemüsewürze (Vegeta, je nach Salzigkeit des Rauchfleischs)
 - **1 TL** Edelsüßes Paprikapulver
 - **4** Lorbeerblätter
-- **100 ml** Pflanzenöl
-- **5 Liter** Wasser *(gesamt inklusive zum Aufgießen)*
 
 ---
 

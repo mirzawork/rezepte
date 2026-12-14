@@ -54,6 +54,8 @@ anpassungen: "Keine"
 - **2 Zehen** Knoblauch *(gepresst)*
 - **2 EL** Speisestärke *(zum Binden der Soße)*
 - **30 g** Butter
+
+### Gewürze
 - **1 TL** Thymian *(getrocknet)*
 - **1 Prise** Salz und Pfeffer *(nach Geschmack)*
 

@@ -50,7 +50,6 @@ anpassungen: "Keine"
 
 ## Zutaten
 
-
 ### Für Füllung & Erdbeersoße:
 - **400 g** frische, reife Erdbeeren (+ **8** Erdbeeren für die Garnitur)
 - **2 EL** Puderzucker
@@ -65,11 +64,13 @@ anpassungen: "Keine"
 - **3 EL** saure Sahne (Sauerrahm)
 - **4 EL** Zucker
 - **1 Msp.** fein abgeriebene Bio-Zitronenschale
-- **1 Prise** Salz
 
 ### Für die Butterbrösel:
 - **100 g** Butter
 - **8 EL** Semmelbrösel
+
+### Gewürze
+- **1 Prise** Salz
 - **2 EL** Zucker-Zimt-Mischung
 
 ---

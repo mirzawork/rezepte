@@ -55,11 +55,13 @@ anpassungen: "60 dag gemischtes Faschiertes (Schwein & Rind) durch 600 g gemisch
 - **2** Knoblauchzehen, gepresst
 - **2** Eier
 - Frische Petersilie, gehackt
-- Majoran, Thymian und etwas gemahlener Kümmel
-- Salz und schwarzer Pfeffer
 - Etwas glattes Mehl zum Wenden
 - **2–3 EL** Öl zum Braten
 - **150–200 ml** Wasser oder Rinder-/Gemüsebrühe zum Aufgießen
+
+### Gewürze
+- Majoran, Thymian und etwas gemahlener Kümmel
+- Salz und schwarzer Pfeffer
 
 ---
 

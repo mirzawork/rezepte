@@ -57,10 +57,12 @@ anpassungen: "Faschierte Fleischsorte explizit als Rinder-, Puten- oder Hühnerf
 - **1** Zwiebel, fein gehackt
 - **1** Karotte, fein gerieben oder sehr fein gewürfelt
 - **2–3 EL** Pflanzenöl
+- Ca. **200–250 ml** Wasser oder leichte Brühe (für die Auflaufform)
+
+### Gewürze
 - **1 TL** Paprikapulver edelsüß
 - **1 TL** Gemüsewürze (z. B. Vegeta)
 - Salz und schwarzer Pfeffer nach Geschmack
-- Ca. **200–250 ml** Wasser oder leichte Brühe (für die Auflaufform)
 
 ---
 

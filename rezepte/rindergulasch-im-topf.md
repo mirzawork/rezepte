@@ -49,13 +49,15 @@ anpassungen: "Keine"
 - **600 g** Rindfleisch *(in Würfel geschnitten)*
 - **2** Zwiebeln *(fein gehackt)*
 - **3 Zehe** Knoblauch *(gehackt)*
-- **1 EL** Vegeta (Gemüsebrühpulver)
-- **0,5 TL** Edelsüß-Paprikapulver *(optional)*
 - **500 ml** Passierte Tomaten
 - **1,5 l** Wasser *(kochend heiß)*
-- **1** Lorbeerblatt
 - **1 Bund** Petersilie *(gehackt)*
 - **1 EL** Semmelbrösel *(zum Binden)*
+
+### Gewürze
+- **1 EL** Vegeta (Gemüsebrühpulver)
+- **0,5 TL** Edelsüß-Paprikapulver *(optional)*
+- **1** Lorbeerblatt
 - **1 Prise** Salz und Pfeffer *(nach Geschmack)*
 
 ---

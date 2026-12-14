@@ -58,9 +58,11 @@ anpassungen: "Keine"
 - **1** Knoblauchzehe, fein gehackt
 - **3 EL** Sojasoße
 - **2 EL** brauner Zucker
-- **1 TL** gemahlener Ingwer
 - **250 g** Reis
 - **2 EL** Butter
+
+### Gewürze
+- **1 TL** gemahlener Ingwer
 - Etwas Öl zum Braten und Salz für das Reiswasser
 
 ---

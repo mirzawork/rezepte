@@ -48,14 +48,16 @@ anpassungen: "Keine"
 ## Zutaten
 
 - **500 g** Glattes Weizenmehl
-- **1 TL** Salz *(für den Teig)*
 - **320 ml** Wasser *(warm)*
 - **Nach Bedarf** Öl *(zum Bestreichen)*
 - **600 g** Frischer Käse
 - **3** Eier
-- **1,5 TL** Salz *(für die Füllung)*
 - **Nach Bedarf** Geschmolzene Butter *(zum Bestreichen)*
 - **Nach Bedarf** Saure Sahne (Sauerrahm) *(zum Bestreichen)*
+
+### Gewürze
+- **1 TL** Salz *(für den Teig)*
+- **1,5 TL** Salz *(für die Füllung)*
 
 ---
 

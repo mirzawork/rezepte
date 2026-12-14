@@ -52,10 +52,12 @@ anpassungen: "Tassen-Angaben ins metrische System (ml / g) umgerechnet"
 - **10 Zehe** Knoblauch *(in dünne Scheiben geschnitten)*
 - **4** Sardellenfilets *(nach Geschmack bis zu einer kleinen Dose)*
 - **50 g** Kapern *(grob gehackt )*
-- **0,25 TL** Chiliflocken *(zerstoßen)*
 - **280 g** Thunfisch in Olivenöl *(1–2 Dosen (ca. 140 g pro Dose), mit Öl verwendet)*
 - **600 ml** Marinara-Sauce *(1 Glas (nach Geschmack))*
 - **15 g** Petersilie *(frisch, fein gehackt )*
+
+### Gewürze
+- **0,25 TL** Chiliflocken *(zerstoßen)*
 
 ---
 

@@ -49,11 +49,8 @@ anpassungen: "Keine (Originalrezept verwendet Kalbfleisch und kommt bereits ohne
 
 ## Zutaten
 
-
 ### Für die Rösti:
 - **600 g** Kartoffeln
-- **1 Prise** Muskatnuss
-- Salz und Pfeffer nach Geschmack
 - Etwas Öl oder Butterschmalz zum Braten
 
 ### Für das Geschnetzelte:
@@ -66,6 +63,10 @@ anpassungen: "Keine (Originalrezept verwendet Kalbfleisch und kommt bereits ohne
 - **3 EL** Sojasoße
 - **2–3 Tropfen** Zitronensaft
 - **½ Bund** frische Petersilie, fein gehackt
+
+### Gewürze
+- **1 Prise** Muskatnuss
+- Salz und Pfeffer nach Geschmack
 - Etwas Öl/Butterschmalz und Olivenöl zum Braten, Salz & Pfeffer
 
 ---

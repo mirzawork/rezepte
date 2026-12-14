@@ -57,10 +57,12 @@ anpassungen: "Keine"
 - **200 g** rote Paprika
 - **200 g** grüne Paprika
 - **60 g** Frühlingszwiebeln, in feine Ringe geschnitten
-- **1** scharfe Chilischote, fein gehackt *(optional / nach Geschmack)*
 - **150 g** Feta-Käse (Salzlakenkäse), fein gerieben
 - **70 ml** Sonnenblumen- oder Olivenöl
 - **2 EL** Apfelessig
+
+### Gewürze
+- **1** scharfe Chilischote, fein gehackt *(optional / nach Geschmack)*
 - **½ TL** Salz
 - Frisch gemahlener schwarzer Pfeffer nach Geschmack
 

@@ -60,6 +60,8 @@ anpassungen: "Keine"
 - **200 g** Feta-Käse, gewürfelt
 - **5 EL** Olivenöl
 - **2 EL** Weinessig *(oder Apfelessig)*
+
+### Gewürze
 - **½ TL** getrockneter Oregano
 - **1 TL** Gemüsewürze (z. B. Vegeta) oder Salz nach Geschmack
 

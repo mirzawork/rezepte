@@ -46,7 +46,6 @@ anpassungen: "Keine"
 
 ## Zutaten
 
-- **1 Prise** Salz *(für den Teig)*
 - **42 g** Germ (Hefe) *(frisch)*
 - **125 ml** Milch *(lauwarm)*
 - **500 g** Weizenmehl *(glatt, gesiebt)*
@@ -54,8 +53,11 @@ anpassungen: "Keine"
 - **2 EL** Öl
 - **250 ml** Sonnenblumenöl *(zum Ausbacken)*
 - **1** Knoblauchzehe *(zerdrückt)*
-- **1 Prise** Salz *(für die Sauce)*
 - **1 EL** Sauerrahm
+
+### Gewürze
+- **1 Prise** Salz *(für den Teig)*
+- **1 Prise** Salz *(für die Sauce)*
 
 ---
 

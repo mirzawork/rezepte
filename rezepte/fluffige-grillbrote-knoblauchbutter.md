@@ -49,12 +49,14 @@ anpassungen: "Keine"
 
 - **510 g** Weizenmehl Type 00 oder 405
 - **320 g** Kaltes Wasser
-- **15 g** Feines Meersalz
 - **15 g** Olivenöl
 - **5 g** Frische Hefe *(Alternativ 1,6g Trockenhefe)*
 - **120 g** Weiche Butter
 - **4** Knoblauchzehen
 - **1 Bund** Schnittlauch oder Petersilie *(nach Belieben gehackt)*
+
+### Gewürze
+- **15 g** Feines Meersalz
 - **1 Prise** Salz & Pfeffer
 - **1 Prise** Chiliflocken *(optional)*
 

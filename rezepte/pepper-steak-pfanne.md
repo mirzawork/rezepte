@@ -57,10 +57,12 @@ anpassungen: "US-Maße (2 lb, ½ cup) ins metrische System umgerechnet"
 - **1** Stück frischer Ingwer (ca. 1–2 cm), fein gehackt
 - **6 EL** neutrales Pflanzenöl (je 2 EL für Marinade, Fleisch & Gemüse)
 - **1½ EL** Honig
-- **½ EL** Hühnergewürz oder Universalgewürz
 - **2 EL** Sojasoße (1 EL helle + 1 EL dunkle Sojasoße)
 - **3 EL** Speisestärke (1½ EL für die Marinade, 1½ EL für die Soße)
 - **120 ml** kaltes Wasser
+
+### Gewürze
+- **½ EL** Hühnergewürz oder Universalgewürz
 - Frisch geschroteter schwarzer Pfeffer und Salz nach Geschmack
 
 ---

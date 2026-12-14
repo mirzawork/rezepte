@@ -47,12 +47,14 @@ anpassungen: "Keine"
 ## Zutaten
 
 - **650 g** Weizenmehl (glatt / Type 405) *(Durchschnittswert zwischen 600-700g)*
-- **1 TL** Salz
 - **1 EL** Öl *(für den Teig)*
 - **350 ml** Lauwarmes Wasser *(nach Bedarf)*
 - **150 g** Butter *(geschmolzen zum Bestreichen)*
 - **100 ml** Kochsahne
 - **3 EL** Öl *(für die Füllung/zum Bestreichen)*
+
+### Gewürze
+- **1 TL** Salz
 - **1 Prise** Salz *(nach Belieben für die Füllung)*
 
 ---

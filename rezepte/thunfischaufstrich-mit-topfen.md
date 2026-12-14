@@ -59,6 +59,8 @@ anpassungen: "Keine"
 - **40 g** Topfen (Quark)
 - **1 TL** frischer Zitronensaft
 - **1 TL** Weißweinessig *(oder Apfelessig)*
+
+### Gewürze
 - Salz und schwarzer Pfeffer nach Geschmack
 
 ---

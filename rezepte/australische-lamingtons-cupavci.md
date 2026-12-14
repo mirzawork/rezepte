@@ -51,11 +51,8 @@ anpassungen: "Keine (Originalrezept ist bereits komplett alkoholfrei)"
 
 ## Zutaten
 
-
 ### Für den Teig:
 - **4** Eier
-- **1 Prise** Salz
-- **1 TL** Vanilleextrakt
 - **200 g** Zucker
 - **100 g** neutrales Pflanzenöl
 - **125 g** Milch
@@ -68,6 +65,10 @@ anpassungen: "Keine (Originalrezept ist bereits komplett alkoholfrei)"
 - **250 ml** Milch
 - **15 g** Butter
 - **200 g** Kokosraspel
+
+### Gewürze
+- **1 Prise** Salz
+- **1 TL** Vanilleextrakt
 
 ---
 

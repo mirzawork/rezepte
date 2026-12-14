@@ -60,6 +60,8 @@ anpassungen: "Keine"
 - **1** Eigelb
 - **2 EL** Sahne (Schlagobers oder Kochsahne)
 - **1–2 EL** Öl
+
+### Gewürze
 - **1 EL** Gemüsewürze (z. B. Vegeta), Salz und schwarzer Pfeffer
 
 ---

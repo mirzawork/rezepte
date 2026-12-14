@@ -55,9 +55,11 @@ anpassungen: "Keine"
 - **150 g** Mayonnaise *(oder Salatcreme)*
 - **50 ml** Gurkenwasser *(aus dem Gurkenglas)*
 - **1 EL** mittelscharfer Senf
+- **0,5 Bund** frischer Schnittlauch *(in feine Röllchen geschnitten)*
+
+### Gewürze
 - **1 TL** Salz *(nach Geschmack)*
 - **0,5 TL** schwarzer Pfeffer *(frisch gemahlen)*
-- **0,5 Bund** frischer Schnittlauch *(in feine Röllchen geschnitten)*
 
 ---
 

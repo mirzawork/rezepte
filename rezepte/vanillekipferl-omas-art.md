@@ -55,9 +55,11 @@ anpassungen: "Exakte Zutatenliste laut persönlicher Vorgabe übernommen (inkl. 
 - **200 g** Margarine (zimmerwarm)
 - **100 g** gemahlene Walnüsse
 - **80 g** Zucker
-- **1 Päckchen** Vanillezucker (für den Teig)
 - **1** Ei
 - *(Zum Wälzen)* ca. **80–100 g** Puderzucker + **1–2 Päckchen** Vanillezucker
+
+### Gewürze
+- **1 Päckchen** Vanillezucker (für den Teig)
 
 ---
 

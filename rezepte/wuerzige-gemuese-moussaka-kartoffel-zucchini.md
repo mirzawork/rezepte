@@ -58,8 +58,10 @@ anpassungen: "Keine"
 - **35 g** Weizenmehl
 - **3** Knoblauchzehen, fein gehackt
 - **1** gehäufter EL frische Petersilie, fein gehackt
-- **1 TL** italienische Kräuter (Thymian, Oregano, Basilikum)
 - **60–90 ml** Olivenöl
+
+### Gewürze
+- **1 TL** italienische Kräuter (Thymian, Oregano, Basilikum)
 - Salz, schwarzer Pfeffer und Gemüsewürze nach Geschmack
 
 ---

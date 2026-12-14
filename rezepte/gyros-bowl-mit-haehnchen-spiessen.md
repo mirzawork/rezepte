@@ -52,17 +52,8 @@ anpassungen: "Keine"
 - **150 g** griechischer Joghurt (für Marinade)
 - **1 EL** Olivenöl (für Marinade)
 - **2** Knoblauchzehen (für Marinade) *(gepresst)*
-- **1 TL** Oregano
-- **1 TL** Paprikapulver
-- **0,5 TL** Kreuzkümmel
-- **0,5 TL** Thymian
-- **1 TL** Salz
-- **1 Prise** Pfeffer
 - **700 g** Kartoffeln
 - **2 EL** Olivenöl (für Kartoffeln)
-- **1 TL** Oregano (für Kartoffeln)
-- **1 TL** Paprikapulver (für Kartoffeln)
-- **1 TL** Salz (für Kartoffeln)
 - **250 g** griechischer Joghurt (für Tzatziki)
 - **1** Gurke *(halbiert, gerieben und ausgedrückt)*
 - **2** Knoblauchzehen (für Tzatziki)
@@ -70,6 +61,17 @@ anpassungen: "Keine"
 - **1 TL** Zitronensaft
 - **200 g** Cherrytomaten
 - **0,5** rote Zwiebel *(in feinen Ringen)*
+
+### Gewürze
+- **1 TL** Oregano
+- **1 TL** Paprikapulver
+- **0,5 TL** Kreuzkümmel
+- **0,5 TL** Thymian
+- **1 TL** Salz
+- **1 Prise** Pfeffer
+- **1 TL** Oregano (für Kartoffeln)
+- **1 TL** Paprikapulver (für Kartoffeln)
+- **1 TL** Salz (für Kartoffeln)
 
 ---
 

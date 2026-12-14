@@ -58,6 +58,8 @@ anpassungen: "Keine"
 - **400 g** Basmatireis
 - **3 EL** Olivenöl
 - **3 EL** flüssige Butter
+
+### Gewürze
 - **1 TL** Currypulver
 - Salz und frisch gemahlener schwarzer Pfeffer
 

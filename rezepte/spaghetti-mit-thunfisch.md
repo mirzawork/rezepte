@@ -56,12 +56,14 @@ anpassungen: "50 ml Weißwein durch 50 ml Gemüsebrühe + 1 TL Zitronensaft erse
 - **2** Knoblauchzehen, halbiert
 - **4 EL** Olivenöl
 - **50 ml** Gemüsebrühe + **1 TL** Zitronensaft *(alkoholfreie Alternative zu Weißwein)*
+- **1 EL** frische Petersilie, gehackt
+- Geriebener Parmesan zum Servieren
+
+### Gewürze
 - **1 TL** Gemüsewürze (z. B. Vegeta)
 - **½ TL** getrockneter Basilikum
 - **¼ TL** frisch gemahlener schwarzer Pfeffer
-- **1 EL** frische Petersilie, gehackt
 - Meersalz nach Geschmack
-- Geriebener Parmesan zum Servieren
 
 ---
 

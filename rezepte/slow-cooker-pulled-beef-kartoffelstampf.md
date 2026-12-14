@@ -52,11 +52,13 @@ anpassungen: "Keine"
 - **250 ml** Rinderfond
 - **2 EL** Worcestershiresauce
 - **1 EL** Tomatenmark
-- **1 Prise** Salz & Pfeffer *(nach Geschmack)*
 - **1 kg** Festkochende Kartoffeln
 - **50 g** Butter
 - **100 ml** Sahne
 - **100 g** Geriebener Käse (z.B. Cheddar oder Gruyère)
+
+### Gewürze
+- **1 Prise** Salz & Pfeffer *(nach Geschmack)*
 
 ---
 

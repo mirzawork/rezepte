@@ -53,9 +53,6 @@ anpassungen: "600 g Schweinelende durch 600 g Putenfilet oder Hähnchenbrustfile
 ## Zutaten
 
 - **600 g** Putenfilet oder Hähnchenbrustfilet, in ca. 3 cm dicke Medaillons geschnitten
-- **2 TL** Salz (für das Fleisch) + **1 TL** Salz (für die Soße) + **1 TL** Salz (für die Spätzle)
-- **1½ TL** schwarzer Pfeffer (1 TL Fleisch, ½ TL Soße)
-- **2 TL** Paprikapulver edelsüß
 - **3 EL** Öl zum Anbraten (2 EL Fleisch, 1 EL Pilze)
 - **300 g** Champignons, geputzt und in Scheiben geschnitten
 - **1** Zwiebel, fein gewürfelt
@@ -63,11 +60,16 @@ anpassungen: "600 g Schweinelende durch 600 g Putenfilet oder Hähnchenbrustfile
 - **300 ml** Gemüse- oder Hühnerbrühe + **2 TL** Zitronensaft *(inkl. alkoholfreiem Ersatz für 150 ml Weißwein)*
 - **200 ml** Sahne (Schlagobers)
 - **1 TL** Zucker
-- **½ TL** gerebelter Thymian
 - **1 EL** heller Soßenbinder oder Speisestärke *(optional)*
 - **1 Packung** (ca. 400–500 g) frische Spätzle
 - **50 g** Butter
 - Einige Stiele frische Petersilie, fein gehackt
+
+### Gewürze
+- **2 TL** Salz (für das Fleisch) + **1 TL** Salz (für die Soße) + **1 TL** Salz (für die Spätzle)
+- **1½ TL** schwarzer Pfeffer (1 TL Fleisch, ½ TL Soße)
+- **2 TL** Paprikapulver edelsüß
+- **½ TL** gerebelter Thymian
 
 ---
 

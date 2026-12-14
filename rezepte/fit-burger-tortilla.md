@@ -52,10 +52,12 @@ anpassungen: "Keine"
 - **1** Große Tomate *(ca. 150g)*
 - **50 g** Rote Zwiebel *(ca. eine halbe kleine Zwiebel)*
 - **60 g** Grüner Salat
-- **1 Prise** Salz, Pfeffer und Knoblauchpulver *(nach Geschmack)*
 - **80 g** Griechischer Joghurt (2% Fett) *(für das Dressing)*
 - **20 g** Ketchup *(ca. 2 Teelöffel)*
 - **1 TL** Senf
+
+### Gewürze
+- **1 Prise** Salz, Pfeffer und Knoblauchpulver *(nach Geschmack)*
 
 ---
 

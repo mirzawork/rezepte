@@ -53,14 +53,16 @@ anpassungen: "Optionalen Speck / Schweinewurst durch Rinder- oder Geflügel-Rauc
 - **400–500 g** (ca. 2–3 Tassen) große weiße Bohnen (z. B. Tetovac / Riesenbohnen)
 - **1** Bund Suppengrün (1 Zwiebel, 2–3 Karotten, 1 Stück Sellerie, Pastinake, Petersilienwurzel)
 - **1–2** Knoblauchzehen
-- **1** Lorbeerblatt & einige schwarze Pfefferkörner
 - **2** größere Zwiebeln, fein gewürfelt *(optional zusätzlich etwas Lauch)*
 - **1 EL** Weizenmehl (+ 1 Prise zum Bestäuben)
-- **2 TL** gemahlenes Paprikapulver (edelsüß oder scharf – je 1 TL für Bohnen und Überguss)
 - **1–2** getrocknete Paprikaschoten *(optional)*
 - **4–5 EL** Pflanzenöl (davon 2 EL für das Paprikaöl am Schluss)
-- Salz, Pfeffer und optional etwas Gemüsewürze nach Geschmack
 - *(Optional)* etwas Rinder- oder Geflügel-Rauchfleisch bzw. Geflügelwurst
+
+### Gewürze
+- **1** Lorbeerblatt & einige schwarze Pfefferkörner
+- **2 TL** gemahlenes Paprikapulver (edelsüß oder scharf – je 1 TL für Bohnen und Überguss)
+- Salz, Pfeffer und optional etwas Gemüsewürze nach Geschmack
 
 ---
 

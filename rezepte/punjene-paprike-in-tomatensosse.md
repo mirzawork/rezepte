@@ -51,17 +51,19 @@ anpassungen: "Keine"
 - **1 EL** Zwiebel *(fein gehackt)*
 - **3 Zehe** Knoblauch
 - **1 EL** Petersilie *(fein gehackt)*
-- **1 TL** Vegeta Maestro Edelsüßpaprika *(gemahlen)*
-- **0,5 TL** Vegeta Maestro schwarzer Pfeffer *(gemahlen)*
-- **1 Prise** Salz *(nach Geschmack)*
 - **1** Ei
-- **2 EL** Vegeta (Würzmischung) *(plus 1 EL für die Sauce)*
 - **100 g** Reis
 - **4 EL** Pflanzenöl
 - **400 ml** Passierte Tomaten
 - **1 Blatt** Staudensellerie
 - **300 ml** Wasser *(plus zusätzlich bei Bedarf)*
 - **1,5 TL** Gussnel (Speisestärke) *(in etwas Wasser aufgelöst)*
+
+### Gewürze
+- **1 TL** Vegeta Maestro Edelsüßpaprika *(gemahlen)*
+- **0,5 TL** Vegeta Maestro schwarzer Pfeffer *(gemahlen)*
+- **1 Prise** Salz *(nach Geschmack)*
+- **2 EL** Vegeta (Würzmischung) *(plus 1 EL für die Sauce)*
 
 ---
 

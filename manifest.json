@@ -1,10 +1,10 @@
 {
-  "name": "Rezepte",
-  "short_name": "Rezepte",
+  "name": "Mahlzeit!",
+  "short_name": "Mahlzeit!",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#FFFFFF",
-  "theme_color": "#111111",
+  "theme_color": "#FFFFFF",
   "icons": [
     {
       "src": "icon-192.png",

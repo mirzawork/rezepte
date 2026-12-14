@@ -48,25 +48,27 @@ anpassungen: "Keine"
 
 - **5** Eier *(Zimmertemperatur)*
 - **180 g** Zucker
-- **1 Päckchen** Vanillinzucker
 - **100 ml** Öl
 - **100 ml** Milch
 - **220 g** Mehl (Typ 400) *(weich)*
 - **10 g** Backpulver
-- **1 Prise** Salz
 - **1** Gel-Lebensmittelfarbe *(verschiedene Farben)*
 - **300 g** Tiefkühl-Beerenmix und Kirschen
 - **4 EL** Zucker für das Fruchtpüree
-- **1 Päckchen** Vanillinzucker für das Fruchtpüree
 - **1 EL** Maisstärke
 - **2 EL** Kaltes Wasser
 - **250 g** Mascarpone
 - **370 ml** Süße Sahne (mind. 30% Fett) *(aufgeteilt)*
 - **80 g** Puderzucker
-- **1 TL** Vanilleextrakt
 - **1** Kremfix *(optional)*
 - **200 g** Weiße Schokolade *(gehackt)*
 - **1** Blaue Lebensmittelfarbe *(für Ganache)*
+
+### Gewürze
+- **1 Päckchen** Vanillinzucker
+- **1 Prise** Salz
+- **1 Päckchen** Vanillinzucker für das Fruchtpüree
+- **1 TL** Vanilleextrakt
 
 ---
 

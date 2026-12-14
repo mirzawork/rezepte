@@ -57,8 +57,10 @@ anpassungen: "Keine"
 - **300 ml** Kochsahne (Schlagobers zum Kochen)
 - **1 TL** Weizenmehl
 - Einige Blätter frischer Basilikum
-- Salz und Gemüsewürze (z. B. Vegeta) nach Geschmack
 - **2–3 EL** Olivenöl
+
+### Gewürze
+- Salz und Gemüsewürze (z. B. Vegeta) nach Geschmack
 
 ---
 
