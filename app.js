@@ -1015,7 +1015,10 @@ function parseIngLine(raw) {
       else baseAmt = amt;
     } else {
       // bund / glas
-      baseAmt = (unit === 'el' || unit === 'tl') ? 0.25 : amt;
+      if (unit === 'g' || unit === 'gr' || unit === 'ml') baseAmt = amt / 100;
+      else if (unit === 'stange' || unit === 'stangen' || unit === 'stk' || unit === 'stück' || unit === '') baseAmt = amt / 4;
+      else if (unit === 'el' || unit === 'tl') baseAmt = 0.25;
+      else baseAmt = amt;
     }
   } else {
     baseAmt = baseUnit === 'stk' ? 1 : (baseUnit === 'g' || baseUnit === 'ml' ? Math.min(packSize, 50) : 0.5);
