@@ -1376,9 +1376,23 @@ function buildSearchString(r) {
   return [r.titel, r.kategorie, ...(r.tags || []), ...(r.zutaten || [])].join(' ').toLowerCase();
 }
 
+function handleConnectHash() {
+  if (location.hash && location.hash.startsWith('#connect=')) {
+    const tok = decodeURIComponent(location.hash.slice('#connect='.length)).trim();
+    if (tok) {
+      localStorage.setItem('rezepte_gh_token', tok);
+      updateSyncIndicator();
+      history.replaceState(null, '', location.pathname + location.search);
+      setTimeout(() => showToast('✓ GitHub Sync & Bring! in diesem Browser verbunden!', 3400), 150);
+    }
+    return true;
+  }
+  return false;
+}
+
 window.addEventListener('hashchange', () => {
+  if (handleConnectHash()) return;
   const slug = location.hash.replace(/^#/, '');
-  if (slug.startsWith('connect=')) return;
   if (slug) openRecipe(slug, false);
   else closeModal(false);
 });
@@ -1395,18 +1409,7 @@ document.addEventListener('keydown', e => {
   }
 });
 
-// Optional 1-click browser setup via #connect=<token> (immediately scrubbed from URL)
-(function handleConnectHash() {
-  if (location.hash && location.hash.startsWith('#connect=')) {
-    const tok = decodeURIComponent(location.hash.slice('#connect='.length)).trim();
-    if (tok) {
-      localStorage.setItem('rezepte_gh_token', tok);
-      history.replaceState(null, '', location.pathname + location.search);
-      setTimeout(() => showToast('✓ GitHub Sync & Bring! in diesem Browser verbunden!', 3400), 300);
-    }
-  }
-})();
-
+handleConnectHash();
 updateSyncIndicator();
 
 fetch('data/recipes.json')
