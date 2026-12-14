@@ -204,13 +204,13 @@
           <label for="set-gh-token">GitHub Fine-Grained Token (nur lokal in diesem Browser)</label>
           <input id="set-gh-token" type="password" placeholder="github_pat_…" autocomplete="off" />
           <span class="field-hint">
-            Ermöglicht <b>dauerhaftes Verschieben von Kategorien</b> (direkt in <code>mirzawork/rezepte</code>) und <b>1-Klick-Übertragung an Bring!</b> (über dein privates <code>mirzawork/rezepte-inbox</code>).
+            Ermöglicht <b>dauerhaftes Verschieben von Kategorien</b> und <b>1-Klick-Übertragung an Bring!</b> direkt über <code>mirzawork/rezepte</code>.
           </span>
         </div>
 
         <div class="field-group">
-          <label for="set-bring-list">Optional: Bring! Listenname (leer = Standardliste)</label>
-          <input id="set-bring-list" type="text" placeholder="z. B. Einkaufen" />
+          <label for="set-bring-list">Standard Bring! Listenname</label>
+          <input id="set-bring-list" type="text" placeholder="z. B. Einkaufsliste, Hofer, Billa…" />
         </div>
 
         <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
@@ -223,11 +223,10 @@
         <div id="settings-status" class="field-hint"></div>
 
         <div class="setup-box">
-          <strong>Einmalige Einrichtung (ca. 2 Minuten):</strong>
+          <strong>Einmalige Einrichtung:</strong>
           <ol>
-            <li>Auf GitHub unter <b>Settings → Developer settings → Fine-grained tokens</b> neuen Token erstellen für <code>mirzawork/rezepte</code> (<i>Contents: Read &amp; write</i>) und <code>mirzawork/rezepte-inbox</code> (<i>Actions: Read &amp; write</i>).</li>
-            <li>In deinem privaten Repo <code>mirzawork/rezepte-inbox</code> unter <b>Settings → Secrets → Actions</b> deine Bring!-Daten als <code>BRING_EMAIL</code> und <code>BRING_PASSWORD</code> hinterlegen.</li>
-            <li>Token oben einfügen &amp; speichern — fertig!</li>
+            <li>GitHub Fine-grained Token für <code>mirzawork/rezepte</code> erstellen (<i>Contents: Read &amp; write</i> und <i>Actions: Read &amp; write</i>).</li>
+            <li>Token oben einfügen, testen &amp; speichern — fertig!</li>
           </ol>
         </div>
       </div>

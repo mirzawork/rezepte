@@ -1,0 +1,32 @@
+name: Einkaufsliste an Bring! senden
+
+on:
+  workflow_dispatch:
+    inputs:
+      items_json:
+        description: 'JSON-Array mit ausgewählten Artikeln [{"name":"Mehl","spec":"1×"}]'
+        required: true
+        type: string
+      list_name:
+        description: 'Optionaler Bring!-Listenname (leer = Standardliste)'
+        required: false
+        default: ''
+        type: string
+
+jobs:
+  bring:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Python & bring-api installieren
+        run: pip install --quiet bring-api aiohttp
+
+      - name: Ausgewählte Artikel in Bring! hinzufügen
+        env:
+          BRING_EMAIL: ${{ secrets.BRING_EMAIL }}
+          BRING_PASSWORD: ${{ secrets.BRING_PASSWORD }}
+          BRING_LIST_NAME: ${{ inputs.list_name || secrets.BRING_LIST_NAME }}
+          BRING_ITEMS_JSON: ${{ inputs.items_json }}
+        run: python3 scripts/push_to_bring.py

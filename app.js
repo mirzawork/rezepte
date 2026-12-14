@@ -1252,7 +1252,7 @@ async function sendSelectedToBring() {
 
   try {
     const startedAt = Date.now() - 5000;
-    await ghApi(`/repos/${GITHUB_OWNER}/${INBOX_REPO}/actions/workflows/push_to_bring.yml/dispatches`, token, {
+    await ghApi(`/repos/${GITHUB_OWNER}/${REZEPTE_REPO}/actions/workflows/push_to_bring.yml/dispatches`, token, {
       method: 'POST',
       body: JSON.stringify({
         ref: 'main',
@@ -1267,7 +1267,7 @@ async function sendSelectedToBring() {
     let outcome = null;
     for (let i = 0; i < 12; i++) {
       await new Promise(r => setTimeout(r, 3000));
-      const runs = await ghApi(`/repos/${GITHUB_OWNER}/${INBOX_REPO}/actions/workflows/push_to_bring.yml/runs?per_page=3`, token);
+      const runs = await ghApi(`/repos/${GITHUB_OWNER}/${REZEPTE_REPO}/actions/workflows/push_to_bring.yml/runs?per_page=3`, token);
       const run = (runs.workflow_runs || []).find(r => new Date(r.created_at).getTime() >= startedAt);
       if (run && run.status === 'completed') {
         outcome = run.conclusion;
@@ -1276,14 +1276,14 @@ async function sendSelectedToBring() {
     }
 
     if (outcome === 'success') {
-      statusEl.textContent = `✓ ${selected.length} Artikel direkt in deine Bring!-Liste übertragen!`;
+      statusEl.textContent = `✓ ${selected.length} Artikel direkt in deine Bring!-Liste „${getBringListName()}“ übertragen!`;
       showToast(`✓ ${selected.length} Artikel in Bring! gespeichert!`, 3200);
     } else if (outcome === null) {
       statusEl.textContent = `✓ Auftrag gestartet (${selected.length} Artikel) – erscheint in wenigen Sekunden in Bring!.`;
       showToast('Auftrag an Bring! gesendet ✓', 3000);
     } else {
-      statusEl.textContent = `Fehler beim Bring!-Upload (${outcome}). Prüfe BRING_EMAIL & BRING_PASSWORD Secrets in rezepte-inbox.`;
-      showToast('Bring!-Upload fehlgeschlagen – Secrets prüfen', 4000);
+      statusEl.textContent = `Fehler beim Bring!-Upload (${outcome}). Prüfe BRING_EMAIL & BRING_PASSWORD Secrets.`;
+      showToast('Bring!-Upload fehlgeschlagen', 4000);
     }
   } catch (err) {
     console.error('Bring push failed:', err);
@@ -1346,11 +1346,11 @@ async function testGitHubConnection() {
     statusEl.textContent = 'Bitte zuerst ein GitHub Token eingeben.';
     return;
   }
-  statusEl.textContent = 'Prüfe Zugriff auf rezepte & rezepte-inbox…';
+  statusEl.textContent = 'Prüfe Zugriff auf mirzawork/rezepte & Bring!-Workflow…';
   try {
     const r1 = await ghApi(`/repos/${GITHUB_OWNER}/${REZEPTE_REPO}`, tok);
-    const r2 = await ghApi(`/repos/${GITHUB_OWNER}/${INBOX_REPO}`, tok);
-    statusEl.textContent = `✓ Verbunden mit ${r1.full_name} & ${r2.full_name}! Jetzt auf „Speichern“ klicken.`;
+    const wf = await ghApi(`/repos/${GITHUB_OWNER}/${REZEPTE_REPO}/actions/workflows/push_to_bring.yml`, tok);
+    statusEl.textContent = `✓ Verbunden mit ${r1.full_name} & Workflow „${wf.name}“! Jetzt auf „Speichern“ klicken.`;
   } catch (err) {
     statusEl.textContent = `✕ Zugriff fehlgeschlagen: ${err.message}`;
   }
@@ -1378,6 +1378,7 @@ function buildSearchString(r) {
 
 window.addEventListener('hashchange', () => {
   const slug = location.hash.replace(/^#/, '');
+  if (slug.startsWith('connect=')) return;
   if (slug) openRecipe(slug, false);
   else closeModal(false);
 });
@@ -1393,6 +1394,18 @@ document.addEventListener('keydown', e => {
     document.getElementById('search').focus();
   }
 });
+
+// Optional 1-click browser setup via #connect=<token> (immediately scrubbed from URL)
+(function handleConnectHash() {
+  if (location.hash && location.hash.startsWith('#connect=')) {
+    const tok = decodeURIComponent(location.hash.slice('#connect='.length)).trim();
+    if (tok) {
+      localStorage.setItem('rezepte_gh_token', tok);
+      history.replaceState(null, '', location.pathname + location.search);
+      setTimeout(() => showToast('✓ GitHub Sync & Bring! in diesem Browser verbunden!', 3400), 300);
+    }
+  }
+})();
 
 updateSyncIndicator();
 
@@ -1411,5 +1424,5 @@ fetch('data/recipes.json')
     updateNavBadges();
 
     const initialSlug = location.hash.replace(/^#/, '');
-    if (initialSlug) openRecipe(initialSlug, false);
+    if (initialSlug && !initialSlug.startsWith('connect=')) openRecipe(initialSlug, false);
   });
