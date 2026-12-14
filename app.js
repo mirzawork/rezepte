@@ -55,7 +55,7 @@ let currentScale = 1;
 
 // Persisted local overrides & state
 let catOverrides = loadJSON('rezepte_cat_overrides', {});
-let weekPlan = loadJSON('rezepte_wochenplan_v1', null);
+let weekPlan = loadJSON('rezepte_wochenplan_v2', null);
 let shopState = loadJSON('rezepte_shop_state_v1', { checked: {}, qtyOverride: {}, customItems: [], showExact: false });
 let pickerTarget = null; // { dayKey, slotId }
 let pickerCat = 'Alle';
@@ -74,7 +74,12 @@ function saveJSON(key, val) {
 }
 
 function getGhToken() { return (localStorage.getItem('rezepte_gh_token') || '').trim(); }
-function getBringListName() { return (localStorage.getItem('rezepte_bring_list') || '').trim(); }
+function getBringListName() { return (localStorage.getItem('rezepte_bring_list') || 'Einkaufsliste').trim(); }
+function setActiveBringList(val) {
+  localStorage.setItem('rezepte_bring_list', val);
+  const setInp = document.getElementById('set-bring-list');
+  if (setInp) setInp.value = val;
+}
 
 function showToast(msg, duration = 2600) {
   const el = document.getElementById('toast');
@@ -296,7 +301,6 @@ async function ghApi(path, token, opts = {}) {
 }
 
 async function commitCategoryChangeToGitHub(token, slug, newCat) {
-  // 1) Update rezepte/<slug>.md frontmatter
   const mdPath = `/repos/${GITHUB_OWNER}/${REZEPTE_REPO}/contents/rezepte/${encodeURIComponent(slug)}.md`;
   const mdFile = await ghApi(mdPath, token);
   const mdText = base64ToUtf8(mdFile.content);
@@ -312,7 +316,6 @@ async function commitCategoryChangeToGitHub(token, slug, newCat) {
     });
   }
 
-  // 2) Update data/recipes.json immediately so live site reflects change on reload
   const jsonPath = `/repos/${GITHUB_OWNER}/${REZEPTE_REPO}/contents/data/recipes.json`;
   const jsonFile = await ghApi(jsonPath, token);
   const list = JSON.parse(base64ToUtf8(jsonFile.content));
@@ -417,83 +420,41 @@ function drawModal() {
   `;
 }
 
-/* ===== VIEW 2: INTERACTIVE WOCHENPLAN ===== */
-function makeTemplateSlots(tplName, day) {
-  if (tplName === 'weekend3') {
-    if (!day.weekend) {
-      return [
-        { id: uid(), label: 'Hauptgericht', type: 'main', slug: null, customText: null, customShop: null },
-        { id: uid(), label: 'Salat', type: 'salad', slug: null, customText: null, customShop: null },
-      ];
-    }
-    return [
-      { id: uid(), label: 'Frühstück', type: 'breakfast', slug: null, customText: null, customShop: null },
-      { id: uid(), label: 'Mittagessen', type: 'main', slug: null, customText: null, customShop: null },
-      { id: uid(), label: 'Abendessen', type: 'main', slug: null, customText: null, customShop: null },
-    ];
-  }
-  if (tplName === 'compact') {
-    return [
-      { id: uid(), label: 'Hauptgericht', type: 'main', slug: null, customText: null, customShop: null },
-    ];
-  }
-  if (tplName === 'empty') {
-    return [
-      { id: uid(), label: 'Mahlzeit', type: 'any', slug: null, customText: null, customShop: null },
-    ];
-  }
-  // Default: 'standard' (Mo-Fr 1 Hauptgericht + Salat; Sa/So 2 Gerichte)
+/* ===== VIEW 2: INTERACTIVE WOCHENPLAN (Mo–Fr 1+1 · Sa/So 3+2) ===== */
+function makeDefaultSlots(day) {
   if (!day.weekend) {
+    // Mo–Fr: 1 Hauptgericht + 1 Salat / Dessert
     return [
       { id: uid(), label: 'Hauptgericht', type: 'main', slug: null, customText: null, customShop: null },
-      { id: uid(), label: 'Salat', type: 'salad', slug: null, customText: null, customShop: null },
+      { id: uid(), label: 'Salat / Dessert', type: 'side', slug: null, customText: null, customShop: null },
     ];
   }
+  // Sa & So: 3 Mahlzeiten + 2 Salat / Dessert
   return [
-    { id: uid(), label: 'Gericht 1', type: 'main', slug: null, customText: null, customShop: null },
-    { id: uid(), label: 'Gericht 2', type: 'main', slug: null, customText: null, customShop: null },
+    { id: uid(), label: 'Frühstück', type: 'breakfast', slug: null, customText: null, customShop: null },
+    { id: uid(), label: 'Mittagessen', type: 'main', slug: null, customText: null, customShop: null },
+    { id: uid(), label: 'Abendessen', type: 'main', slug: null, customText: null, customShop: null },
+    { id: uid(), label: 'Salat / Dessert 1', type: 'side', slug: null, customText: null, customShop: null },
+    { id: uid(), label: 'Salat / Dessert 2', type: 'side', slug: null, customText: null, customShop: null },
   ];
 }
 
-function createEmptyPlan(tplName = 'standard') {
+function createEmptyPlan() {
   const days = {};
-  DAYS.forEach(d => { days[d.key] = makeTemplateSlots(tplName, d); });
-  return { template: tplName, days };
+  DAYS.forEach(d => { days[d.key] = makeDefaultSlots(d); });
+  return { days };
 }
 
 function ensureWeekPlan() {
   if (!weekPlan || !weekPlan.days) {
-    weekPlan = createEmptyPlan('standard');
+    weekPlan = createEmptyPlan();
     saveWeekPlan();
   }
-  const sel = document.getElementById('template-select');
-  if (sel && weekPlan.template) sel.value = weekPlan.template;
 }
 
 function saveWeekPlan() {
-  saveJSON('rezepte_wochenplan_v1', weekPlan);
+  saveJSON('rezepte_wochenplan_v2', weekPlan);
   updateNavBadges();
-}
-
-function applyTemplate(tplName) {
-  const oldDays = weekPlan ? weekPlan.days : {};
-  const next = createEmptyPlan(tplName);
-  // Preserve already-filled meals in matching slot indices where sensible
-  DAYS.forEach(d => {
-    const prevSlots = oldDays[d.key] || [];
-    next.days[d.key].forEach((slot, idx) => {
-      const old = prevSlots[idx];
-      if (old && (old.slug || old.customText)) {
-        slot.slug = old.slug;
-        slot.customText = old.customText;
-        slot.customShop = old.customShop;
-      }
-    });
-  });
-  weekPlan = next;
-  saveWeekPlan();
-  renderWeekPlan();
-  showToast('Vorlage übernommen ✓');
 }
 
 function shuffled(arr) {
@@ -510,6 +471,7 @@ function autoFillPlan(replaceAll = false) {
   const mains = allRecipes.filter(r => r.kategorie === 'Hauptspeise');
   const quickMains = mains.filter(r => (r.total || 45) <= 65);
   const salads = allRecipes.filter(r => r.kategorie === 'Salat');
+  const desserts = allRecipes.filter(r => r.kategorie === 'Dessert' || r.kategorie === 'Kuchen & Gebäck');
   const breakfasts = allRecipes.filter(r => r.kategorie === 'Frühstück');
 
   const usedSlugs = new Set();
@@ -525,28 +487,31 @@ function autoFillPlan(replaceAll = false) {
       if (forbidRe && forbidRe.test(r.titel)) return false;
       return true;
     });
-    const pick = candidates[0] || shuffled(pool)[0] || null;
+    const pick = candidates[0] || shuffled(pool).find(r => !forbidRe || !forbidRe.test(r.titel)) || shuffled(pool)[0] || null;
     if (pick) usedSlugs.add(pick.slug);
     return pick;
   }
 
-  // Decide which weekday salad slots to fill (3 days so it stays fresh and balanced)
-  const saladDayKeys = shuffled(['mo', 'di', 'mi', 'do', 'fr']).slice(0, 3);
+  // Pick 3 weekdays for automatic salads so the week stays balanced
+  const weekdaySaladKeys = shuffled(['mo', 'di', 'mi', 'do', 'fr']).slice(0, 3);
 
   DAYS.forEach(d => {
     const slots = weekPlan.days[d.key] || [];
     let dayMainTitle = '';
+    let sideIdx = 0;
+
     slots.forEach(slot => {
       if (!replaceAll && (slot.slug || slot.customText)) {
         if (slot.slug) {
           const r = allRecipes.find(x => x.slug === slot.slug);
           if (r) dayMainTitle += ' ' + r.titel;
         }
+        if (slot.type === 'side') sideIdx++;
         return;
       }
-      if (replaceAll && slot.customText && slot.type === 'breakfast') return; // Keep manual breakfast notes on reroll
+      if (replaceAll && slot.customText && slot.type === 'breakfast') return;
 
-      if (slot.type === 'main' || slot.type === 'any') {
+      if (slot.type === 'main') {
         const pool = (!d.weekend && quickMains.length >= 5) ? quickMains : mains;
         const chosen = pickOne(pool);
         if (chosen) {
@@ -555,16 +520,21 @@ function autoFillPlan(replaceAll = false) {
           slot.customShop = null;
           dayMainTitle += ' ' + chosen.titel;
         }
-      } else if (slot.type === 'salad') {
+      } else if (slot.type === 'side') {
+        sideIdx++;
         if (replaceAll) { slot.slug = null; slot.customText = null; slot.customShop = null; }
-        if (saladDayKeys.includes(d.key) && !/salat/i.test(dayMainTitle)) {
-          const hasPotato = /kartoffel|erdäpfel|rösti/i.test(dayMainTitle);
-          const chosen = pickOne(salads, hasPotato ? /kartoffel|erdäpfel/i : null);
-          if (chosen) {
-            slot.slug = chosen.slug;
-            slot.customText = null;
-            slot.customShop = null;
+        const hasPotato = /kartoffel|erdäpfel|rösti/i.test(dayMainTitle);
+        if (!d.weekend) {
+          if (weekdaySaladKeys.includes(d.key) && !/salat/i.test(dayMainTitle)) {
+            const chosen = pickOne(salads, hasPotato ? /kartoffel|erdäpfel/i : null);
+            if (chosen) slot.slug = chosen.slug;
           }
+        } else {
+          // Weekend: Side 1 -> Salat, Side 2 -> Dessert / Kuchen
+          const chosen = sideIdx === 1
+            ? pickOne(salads, hasPotato ? /kartoffel|erdäpfel/i : null)
+            : pickOne(desserts);
+          if (chosen) slot.slug = chosen.slug;
         }
       } else if (slot.type === 'breakfast') {
         if (breakfasts.length) {
@@ -585,7 +555,7 @@ function autoFillPlan(replaceAll = false) {
 }
 
 function clearPlan() {
-  weekPlan = createEmptyPlan(weekPlan ? weekPlan.template : 'standard');
+  weekPlan = createEmptyPlan();
   saveWeekPlan();
   renderWeekPlan();
   showToast('Wochenplan geleert');
@@ -593,7 +563,7 @@ function clearPlan() {
 
 function addExtraSlot(dayKey) {
   ensureWeekPlan();
-  const newSlot = { id: uid(), label: 'Extra / Notiz', type: 'extra', slug: null, customText: null, customShop: null, extra: true };
+  const newSlot = { id: uid(), label: 'Extra / Platzhalter', type: 'extra', slug: null, customText: null, customShop: null, extra: true };
   weekPlan.days[dayKey].push(newSlot);
   saveWeekPlan();
   renderWeekPlan();
@@ -606,9 +576,7 @@ function clearOrRemoveSlot(event, dayKey, slotId) {
   const idx = slots.findIndex(s => s.id === slotId);
   if (idx === -1) return;
   const slot = slots[idx];
-  if (slot.extra && !slot.slug && !slot.customText) {
-    slots.splice(idx, 1);
-  } else if (slot.extra) {
+  if (slot.extra) {
     slots.splice(idx, 1);
   } else {
     slot.slug = null;
@@ -661,9 +629,9 @@ function renderWeekPlan() {
         `;
       }
       const placeholder = slot.type === 'breakfast'
-        ? 'Tippen (z. B. Eier, Brot…)'
-        : slot.type === 'salad'
-          ? '+ Salat wählen (optional)'
+        ? '+ Frühstück / Freitext (z. B. Eier)'
+        : slot.type === 'side'
+          ? '+ Salat oder Dessert wählen'
           : '+ Gericht wählen oder eintippen';
       return `
         <div class="meal-slot empty-slot" onclick="openPicker('${d.key}','${slot.id}')">
@@ -671,7 +639,7 @@ function renderWeekPlan() {
             <span class="slot-label">${esc(slot.label)}</span>
             <span class="slot-placeholder">${placeholder}</span>
           </div>
-          ${slot.extra ? `<button class="slot-act-btn" onclick="clearOrRemoveSlot(event,'${d.key}','${slot.id}')" title="Slot entfernen">×</button>` : ''}
+          ${slot.extra ? `<button class="slot-act-btn" onclick="clearOrRemoveSlot(event,'${d.key}','${slot.id}')" title="Platzhalter entfernen">×</button>` : ''}
         </div>
       `;
     }).join('');
@@ -680,10 +648,10 @@ function renderWeekPlan() {
       <div class="day-card${d.weekend ? ' weekend' : ''}">
         <div class="day-head">
           <span class="day-name">${d.name}</span>
-          <span class="day-sub">${d.weekend ? 'Wochenende' : 'Werktag'}</span>
+          <span class="day-sub">${d.weekend ? '3 + 2' : '1 + 1'}</span>
         </div>
         <div class="slot-list">${slotsHtml}</div>
-        <button class="add-slot-btn" onclick="addExtraSlot('${d.key}')">+ Extra / Dessert / Notiz</button>
+        <button class="add-slot-btn" onclick="addExtraSlot('${d.key}')">+ Platzhalter hinzufügen</button>
       </div>
     `;
   }).join('');
@@ -701,7 +669,7 @@ function openPicker(dayKey, slotId) {
   document.getElementById('picker-custom-title').value = slot.customText || '';
   document.getElementById('picker-custom-shop').value = slot.customShop || '';
 
-  if (slot.type === 'salad') pickerCat = 'Salat';
+  if (slot.type === 'side') pickerCat = 'Salat & Dessert';
   else if (slot.type === 'main') pickerCat = 'Hauptspeise';
   else pickerCat = 'Alle';
 
@@ -737,7 +705,7 @@ function switchPickerTab(tab) {
 function renderPickerCats() {
   const counts = {};
   allRecipes.forEach(r => { counts[r.kategorie] = (counts[r.kategorie] || 0) + 1; });
-  const cats = ['Alle', ...Object.keys(counts).sort((a, b) => counts[b] - counts[a])];
+  const cats = ['Alle', 'Salat & Dessert', ...Object.keys(counts).sort((a, b) => counts[b] - counts[a])];
   document.getElementById('picker-cats').innerHTML = cats.map(c =>
     `<button type="button" class="chip${c === pickerCat ? ' active' : ''}" onclick="setPickerCat('${c.replace(/'/g, "\\'")}')">${esc(c)}</button>`
   ).join('');
@@ -749,10 +717,16 @@ function setPickerCat(cat) {
   renderPickerList();
 }
 
+function matchesPickerCat(r, cat) {
+  if (cat === 'Alle') return true;
+  if (cat === 'Salat & Dessert') return r.kategorie === 'Salat' || r.kategorie === 'Dessert' || r.kategorie === 'Kuchen & Gebäck';
+  return r.kategorie === cat;
+}
+
 function renderPickerList() {
   const q = (document.getElementById('picker-search').value || '').trim().toLowerCase();
   const list = allRecipes.filter(r => {
-    if (!q && pickerCat !== 'Alle' && r.kategorie !== pickerCat) return false;
+    if (!q && !matchesPickerCat(r, pickerCat)) return false;
     if (!q) return true;
     return r._search.includes(q);
   });
@@ -787,7 +761,7 @@ function selectRecipeForSlot(slug) {
 
 function pickRandomForCurrentSlot() {
   if (!pickerTarget) return;
-  const pool = allRecipes.filter(r => pickerCat === 'Alle' || r.kategorie === pickerCat);
+  const pool = allRecipes.filter(r => matchesPickerCat(r, pickerCat));
   if (!pool.length) return;
   const chosen = pool[Math.floor(Math.random() * pool.length)];
   selectRecipeForSlot(chosen.slug);
@@ -1163,6 +1137,11 @@ function renderShoppingList() {
     }).join('');
 
   const selectedCount = items.filter(x => x.checked).length;
+  const bringSel = document.getElementById('bring-list-select');
+  if (bringSel) {
+    const curList = getBringListName();
+    if ([...bringSel.options].some(o => o.value === curList)) bringSel.value = curList;
+  }
   const bringBtn = document.getElementById('bring-send-btn');
   bringBtn.textContent = `An Bring! senden (${selectedCount})`;
   bringBtn.disabled = selectedCount === 0;

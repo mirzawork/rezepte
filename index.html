@@ -68,15 +68,9 @@
       <div class="section-header">
         <div class="section-title-group">
           <h1>Wochenplan</h1>
-          <p>Klicke auf eine Karte, um ein Gericht auszutauschen oder eigenen Freitext (z. B. Eier) einzutragen.</p>
+          <p>Mo–Fr: 1 Gericht + 1 Salat/Dessert · Sa &amp; So: 3 Mahlzeiten + 2 Salat/Dessert. Klicke auf eine Karte zum Tauschen oder für Freitext (z. B. Eier).</p>
         </div>
         <div class="section-toolbar">
-          <select id="template-select" class="mono-select" onchange="applyTemplate(this.value)" aria-label="Wochenplan-Vorlage">
-            <option value="standard">Vorlage: Mo–Fr 1 + Salat · Sa/So 2</option>
-            <option value="weekend3">Vorlage: Mo–Fr 1 + Salat · Sa/So 3 (inkl. Frühstück)</option>
-            <option value="compact">Vorlage: Kompakt (1 Gericht/Tag)</option>
-            <option value="empty">Vorlage: Leer (Selbst planen)</option>
-          </select>
           <button class="mono-btn" onclick="autoFillPlan(false)">↻ Automatisch füllen</button>
           <button class="mono-btn" onclick="autoFillPlan(true)" title="Alle Felder neu auslosen">🎲 Neu würfeln</button>
           <button class="mono-btn" onclick="clearPlan()">Leeren</button>
@@ -122,6 +116,14 @@
           <div class="section-toolbar">
             <button class="mono-btn" onclick="copyShoppingList(this)">Liste kopieren</button>
             <button class="mono-btn" onclick="shareShoppingList()">Teilen</button>
+            <select id="bring-list-select" class="mono-select" onchange="setActiveBringList(this.value)" aria-label="Bring! Ziel-Liste">
+              <option value="Einkaufsliste">Bring!: Einkaufsliste</option>
+              <option value="Hofer">Bring!: Hofer</option>
+              <option value="Billa">Bring!: Billa</option>
+              <option value="Spar">Bring!: Spar</option>
+              <option value="Lidl">Bring!: Lidl</option>
+              <option value="Penny">Bring!: Penny</option>
+            </select>
             <button class="mono-btn primary" id="bring-send-btn" onclick="sendSelectedToBring()">
               An Bring! senden
             </button>
