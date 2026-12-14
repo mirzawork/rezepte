@@ -73,12 +73,12 @@ function saveJSON(key, val) {
   try { localStorage.setItem(key, JSON.stringify(val)); } catch {}
 }
 
+const DELETED_BRING_LISTS = new Set(['hofer', 'billa', 'spar', 'lidl', 'penny']);
 function getGhToken() { return (localStorage.getItem('rezepte_gh_token') || '').trim(); }
-function getBringListName() { return (localStorage.getItem('rezepte_bring_list') || 'Einkaufsliste').trim(); }
-function setActiveBringList(val) {
-  localStorage.setItem('rezepte_bring_list', val);
-  const setInp = document.getElementById('set-bring-list');
-  if (setInp) setInp.value = val;
+function getBringListName() {
+  const saved = (localStorage.getItem('rezepte_bring_list') || '').trim();
+  if (!saved || DELETED_BRING_LISTS.has(saved.toLowerCase())) return 'Einkaufsliste';
+  return saved;
 }
 
 function showToast(msg, duration = 2600) {
@@ -454,6 +454,10 @@ function ensureWeekPlan() {
 
 function saveWeekPlan() {
   saveJSON('rezepte_wochenplan_v2', weekPlan);
+  if (shopState && shopState.cleared) {
+    shopState.cleared = false;
+    saveJSON('rezepte_shop_state_v1', shopState);
+  }
   updateNavBadges();
 }
 
@@ -1021,37 +1025,42 @@ function parseCustomShopEntry(text) {
 function computeShoppingItems() {
   ensureWeekPlan();
   const map = new Map();
+  const hidden = shopState.hidden || {};
 
-  // 1) Collect from planned recipe slots & custom slot notes
-  DAYS.forEach(d => {
-    (weekPlan.days[d.key] || []).forEach(slot => {
-      if (slot.slug) {
-        const rec = allRecipes.find(r => r.slug === slot.slug);
-        if (!rec) return;
-        (rec.zutaten || []).forEach(line => {
-          const p = parseIngLine(line);
-          if (!p) return;
-          const key = p.name.toLowerCase();
-          if (!map.has(key)) {
-            map.set(key, { key, name: p.name, aisle: p.aisle, packSize: p.packSize, baseUnit: p.baseUnit, totalAmt: 0, recipeCount: 0 });
-          }
-          const entry = map.get(key);
-          entry.totalAmt += p.baseAmt;
-          entry.recipeCount += 1;
-        });
-      } else if (slot.customShop) {
-        slot.customShop.split(',').forEach(part => {
-          const parsed = parseCustomShopEntry(part);
-          if (!parsed) return;
-          const key = 'custom:' + parsed.name.toLowerCase();
-          if (!map.has(key)) {
-            map.set(key, { key, name: parsed.name, aisle: 'Eigene Artikel', packSize: 1, baseUnit: 'stk', totalAmt: 0, recipeCount: 1 });
-          }
-          map.get(key).totalAmt += parsed.count;
-        });
-      }
+  // 1) Collect from planned recipe slots & custom slot notes (unless list was manually cleared)
+  if (!shopState.cleared) {
+    DAYS.forEach(d => {
+      (weekPlan.days[d.key] || []).forEach(slot => {
+        if (slot.slug) {
+          const rec = allRecipes.find(r => r.slug === slot.slug);
+          if (!rec) return;
+          (rec.zutaten || []).forEach(line => {
+            const p = parseIngLine(line);
+            if (!p) return;
+            const key = p.name.toLowerCase();
+            if (hidden[key]) return;
+            if (!map.has(key)) {
+              map.set(key, { key, name: p.name, aisle: p.aisle, packSize: p.packSize, baseUnit: p.baseUnit, totalAmt: 0, recipeCount: 0 });
+            }
+            const entry = map.get(key);
+            entry.totalAmt += p.baseAmt;
+            entry.recipeCount += 1;
+          });
+        } else if (slot.customShop) {
+          slot.customShop.split(',').forEach(part => {
+            const parsed = parseCustomShopEntry(part);
+            if (!parsed) return;
+            const key = 'custom:' + parsed.name.toLowerCase();
+            if (hidden[key]) return;
+            if (!map.has(key)) {
+              map.set(key, { key, name: parsed.name, aisle: 'Eigene Artikel', packSize: 1, baseUnit: 'stk', totalAmt: 0, recipeCount: 1 });
+            }
+            map.get(key).totalAmt += parsed.count;
+          });
+        }
+      });
     });
-  });
+  }
 
   // 2) Add manually added shopping items
   (shopState.customItems || []).forEach(ci => {
@@ -1110,6 +1119,9 @@ function renderShoppingList() {
           const detailHtml = (shopState.showExact && it.detail)
             ? `<span class="shop-detail">${esc(it.detail)}</span>`
             : '';
+          const delCall = it.manualId
+            ? `removeCustomShopItem('${it.manualId}')`
+            : `hideShopItem('${safeKey}')`;
           return `
             <li class="shop-row${it.checked ? '' : ' unchecked'}">
               <input type="checkbox" ${it.checked ? 'checked' : ''} onchange="toggleShopItem('${safeKey}', this.checked)" aria-label="${esc(it.name)}" />
@@ -1122,7 +1134,7 @@ function renderShoppingList() {
                 <span class="shop-name">${esc(it.name)}</span>
                 ${detailHtml}
               </span>
-              ${it.manualId ? `<button class="slot-act-btn" onclick="removeCustomShopItem('${it.manualId}')" title="Entfernen">×</button>` : ''}
+              <button class="slot-act-btn" onclick="${delCall}" title="Aus Liste entfernen" aria-label="Entfernen">×</button>
             </li>
           `;
         }).join('');
@@ -1137,21 +1149,17 @@ function renderShoppingList() {
     }).join('');
 
   const selectedCount = items.filter(x => x.checked).length;
-  const bringSel = document.getElementById('bring-list-select');
-  if (bringSel) {
-    const curList = getBringListName();
-    if ([...bringSel.options].some(o => o.value === curList)) bringSel.value = curList;
-  }
   const bringBtn = document.getElementById('bring-send-btn');
   bringBtn.textContent = `An Bring! senden (${selectedCount})`;
   bringBtn.disabled = selectedCount === 0;
   document.getElementById('bring-status').textContent = selectedCount
-    ? `${selectedCount} von ${items.length} Artikeln ausgewählt`
+    ? `${selectedCount} von ${items.length} ausgewählten Artikeln → Bring! (${getBringListName()})`
     : 'Keine Artikel ausgewählt';
   updateNavBadges();
 }
 
 function toggleShopItem(key, isChecked) {
+  shopState.checked = shopState.checked || {};
   shopState.checked[key] = isChecked;
   saveJSON('rezepte_shop_state_v1', shopState);
   renderShoppingList();
@@ -1159,6 +1167,7 @@ function toggleShopItem(key, isChecked) {
 
 function stepShopQty(key, delta, current) {
   const next = Math.max(1, Math.min(99, current + delta));
+  shopState.qtyOverride = shopState.qtyOverride || {};
   shopState.qtyOverride[key] = next;
   saveJSON('rezepte_shop_state_v1', shopState);
   renderShoppingList();
@@ -1172,17 +1181,38 @@ function toggleExactDetails(val) {
 
 function selectAllShopping(val) {
   const items = computeShoppingItems();
+  shopState.checked = shopState.checked || {};
   items.forEach(it => { shopState.checked[it.key] = val; });
   saveJSON('rezepte_shop_state_v1', shopState);
   renderShoppingList();
 }
 
+function hideShopItem(key) {
+  shopState.hidden = shopState.hidden || {};
+  shopState.hidden[key] = true;
+  saveJSON('rezepte_shop_state_v1', shopState);
+  renderShoppingList();
+}
+
+function clearShoppingList() {
+  shopState.cleared = true;
+  shopState.customItems = [];
+  shopState.checked = {};
+  shopState.qtyOverride = {};
+  shopState.hidden = {};
+  saveJSON('rezepte_shop_state_v1', shopState);
+  renderShoppingList();
+  showToast('Einkaufsliste in der App geleert ✓');
+}
+
 function resetShoppingOverrides() {
+  shopState.cleared = false;
+  shopState.hidden = {};
   shopState.checked = {};
   shopState.qtyOverride = {};
   saveJSON('rezepte_shop_state_v1', shopState);
   renderShoppingList();
-  showToast('Einkaufsliste neu berechnet ✓');
+  showToast('Einkaufsliste aus Wochenplan geladen ✓');
 }
 
 function addCustomShoppingItem(e) {

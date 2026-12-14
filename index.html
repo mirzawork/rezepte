@@ -96,7 +96,8 @@
             </label>
             <button class="mono-btn sm" onclick="selectAllShopping(true)">Alle</button>
             <button class="mono-btn sm" onclick="selectAllShopping(false)">Keine</button>
-            <button class="mono-btn sm" onclick="resetShoppingOverrides()">↻ Neu berechnen</button>
+            <button class="mono-btn sm" onclick="resetShoppingOverrides()">↻ Aus Wochenplan</button>
+            <button class="mono-btn sm" onclick="clearShoppingList()">Liste leeren</button>
           </div>
         </div>
 
@@ -106,24 +107,16 @@
         </form>
 
         <div id="shop-empty" class="empty" style="display:none;">
-          Dein Wochenplan ist noch leer. Fülle zuerst den Wochenplan oder füge oben eigene Artikel hinzu.
+          Deine Einkaufsliste ist leer. Tippe auf „↻ Aus Wochenplan“ oder füge oben eigene Artikel hinzu.
         </div>
 
         <div id="shop-groups" class="shop-groups"></div>
 
         <div id="bring-bar" class="bring-bar" style="display:none;">
-          <div class="bring-status" id="bring-status">Nur ausgewählte Artikel werden übertragen.</div>
+          <div class="bring-status" id="bring-status">Nur ausgewählte Artikel werden an Bring! (Einkaufsliste) übertragen.</div>
           <div class="section-toolbar">
             <button class="mono-btn" onclick="copyShoppingList(this)">Liste kopieren</button>
             <button class="mono-btn" onclick="shareShoppingList()">Teilen</button>
-            <select id="bring-list-select" class="mono-select" onchange="setActiveBringList(this.value)" aria-label="Bring! Ziel-Liste">
-              <option value="Einkaufsliste">Bring!: Einkaufsliste</option>
-              <option value="Hofer">Bring!: Hofer</option>
-              <option value="Billa">Bring!: Billa</option>
-              <option value="Spar">Bring!: Spar</option>
-              <option value="Lidl">Bring!: Lidl</option>
-              <option value="Penny">Bring!: Penny</option>
-            </select>
             <button class="mono-btn primary" id="bring-send-btn" onclick="sendSelectedToBring()">
               An Bring! senden
             </button>
@@ -209,8 +202,8 @@
         </div>
 
         <div class="field-group">
-          <label for="set-bring-list">Standard Bring! Listenname</label>
-          <input id="set-bring-list" type="text" placeholder="z. B. Einkaufsliste, Hofer, Billa…" />
+          <label for="set-bring-list">Bring! Listenname</label>
+          <input id="set-bring-list" type="text" placeholder="Einkaufsliste" />
         </div>
 
         <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
