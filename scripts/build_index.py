@@ -114,6 +114,54 @@ def parse_recipe(md_path: str) -> dict:
     }
 
 
+def write_bring_recipe_page(r: dict, out_dir: str):
+    """Generate a minimal Schema.org Recipe JSON-LD page so Bring! official deeplink can import any recipe."""
+    import html as html_mod
+
+    site_base = "https://mirzawork.github.io/rezepte"
+    clean_ings = [
+        re.sub(r"\*\*|\*", "", z).strip()
+        for z in (r.get("zutaten") or [])
+        if z and not z.startswith("### ")
+    ]
+    clean_steps = [
+        {"@type": "HowToStep", "text": re.sub(r"\*\*|\*", "", s).strip()}
+        for s in (r.get("schritte") or [])
+        if s and not s.startswith("### ")
+    ]
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "Recipe",
+        "name": r["titel"],
+        "author": {"@type": "Person", "name": "Rezepte-Sammlung"},
+        "image": [f"{site_base}/{r['img']}"],
+        "recipeYield": r.get("portionen") or "4 Portionen",
+        "recipeCategory": r.get("kategorie") or "Hauptspeise",
+        "recipeIngredient": clean_ings,
+        "recipeInstructions": clean_steps,
+    }
+    ld_json = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
+    title_esc = html_mod.escape(r["titel"])
+    slug_esc = html_mod.escape(r["slug"])
+    page = f"""<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>{title_esc} – Rezepte</title>
+<script type="application/ld+json">{ld_json}</script>
+<meta http-equiv="refresh" content="0; url=../#{slug_esc}" />
+</head>
+<body>
+<h1>{title_esc}</h1>
+<p><a href="../#{slug_esc}">Zum Rezept öffnen</a></p>
+</body>
+</html>
+"""
+    with open(os.path.join(out_dir, f"{r['slug']}.html"), "w", encoding="utf-8") as f:
+        f.write(page)
+
+
 def main():
     md_files = sorted(
         p for p in glob.glob(os.path.join(REZEPTE_DIR, "*.md"))
@@ -125,7 +173,12 @@ def main():
     with open(OUT_JSON, "w", encoding="utf-8") as f:
         json.dump(recipes, f, ensure_ascii=False, separators=(",", ":"))
 
-    print(f"Built {OUT_JSON} with {len(recipes)} recipes and thumbnails.")
+    bring_dir = os.path.join(REPO_ROOT, "r")
+    os.makedirs(bring_dir, exist_ok=True)
+    for r in recipes:
+        write_bring_recipe_page(r, bring_dir)
+
+    print(f"Built {OUT_JSON} with {len(recipes)} recipes, thumbnails, and Bring! JSON-LD pages.")
 
 
 if __name__ == "__main__":

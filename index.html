@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="description" content="Minimalistische deutsche Rezepte-Sammlung im Schwarz-Weiß-Editorial-Stil." />
+  <meta name="description" content="Minimalistische deutsche Rezepte-Sammlung mit Wochenplan, Einkaufsliste und Bring!-Integration." />
   <meta name="theme-color" content="#FFFFFF" id="meta-theme-color" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -12,616 +12,136 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
   <title>Rezepte</title>
-  <style>
-    :root,
-    [data-theme="light"] {
-      --bg: #FFFFFF;
-      --surface: #F9F9F9;
-      --surface-hover: #F2F2F2;
-      --header-bg: rgba(255, 255, 255, 0.94);
-      --ink: #191919;
-      --ink-strong: #000000;
-      --ink-body: #292929;
-      --muted: #6B6B6B;
-      --border: #EFEFEF;
-      --border-strong: #DCDCDC;
-      --img-border: rgba(0, 0, 0, 0.06);
-      --backdrop: rgba(0, 0, 0, 0.44);
-      --modal-shadow: 0 24px 64px rgba(0, 0, 0, 0.14);
-    }
-
-    [data-theme="dark"] {
-      --bg: #111111;
-      --surface: #1A1A1A;
-      --surface-hover: #242424;
-      --header-bg: rgba(17, 17, 17, 0.94);
-      --ink: #F2F2F2;
-      --ink-strong: #FFFFFF;
-      --ink-body: #DCDCDC;
-      --muted: #969696;
-      --border: #242424;
-      --border-strong: #363636;
-      --img-border: rgba(255, 255, 255, 0.07);
-      --backdrop: rgba(0, 0, 0, 0.72);
-      --modal-shadow: 0 28px 72px rgba(0, 0, 0, 0.6);
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-      min-height: 100dvh;
-      transition: background-color 0.2s ease, color 0.2s ease;
-    }
-
-    /* Medium.com Editorial Header */
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 30;
-      background: var(--header-bg);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
-    }
-    .header-top {
-      max-width: 1400px;
-      margin: 0 auto;
-      padding: 14px 20px 10px;
-      display: flex;
-      align-items: center;
-      gap: 16px;
-    }
-    .brand {
-      display: inline-flex;
-      align-items: baseline;
-      gap: 9px;
-      text-decoration: none;
-      color: var(--ink-strong);
-      cursor: pointer;
-      user-select: none;
-      flex-shrink: 0;
-    }
-    .brand-wordmark {
-      font-family: "Source Serif 4", Georgia, Cambria, serif;
-      font-size: 26px;
-      font-weight: 700;
-      letter-spacing: -0.035em;
-      line-height: 1;
-    }
-    .brand-count {
-      font-size: 12px;
-      font-weight: 500;
-      color: var(--muted);
-      font-variant-numeric: tabular-nums;
-    }
-
-    .search-wrap {
-      flex: 1;
-      max-width: 340px;
-      margin-left: auto;
-      position: relative;
-    }
-    .search-icon {
-      position: absolute;
-      left: 13px;
-      top: 50%;
-      transform: translateY(-50%);
-      color: var(--muted);
-      pointer-events: none;
-      display: flex;
-    }
-    .search-wrap input {
-      width: 100%;
-      padding: 8px 14px 8px 36px;
-      border-radius: 999px;
-      border: 1px solid transparent;
-      background: var(--surface);
-      color: var(--ink);
-      font-family: inherit;
-      font-size: 13.5px;
-      outline: none;
-      transition: background 0.15s, border-color 0.15s;
-    }
-    .search-wrap input::placeholder { color: var(--muted); }
-    .search-wrap input:focus {
-      background: var(--bg);
-      border-color: var(--ink);
-    }
-
-    .theme-btn {
-      width: 34px;
-      height: 34px;
-      border-radius: 999px;
-      border: 1px solid var(--border-strong);
-      background: transparent;
-      color: var(--muted);
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      transition: color 0.15s, border-color 0.15s;
-    }
-    .theme-btn:hover {
-      color: var(--ink-strong);
-      border-color: var(--ink-strong);
-    }
-
-    /* Medium-style Underline Topic Tabs */
-    .tabs-bar {
-      max-width: 1400px;
-      margin: 0 auto;
-      padding: 0 20px;
-      display: flex;
-      gap: 24px;
-      overflow-x: auto;
-      scrollbar-width: none;
-    }
-    .tabs-bar::-webkit-scrollbar { display: none; }
-    .tab {
-      border: none;
-      border-bottom: 1.5px solid transparent;
-      background: transparent;
-      color: var(--muted);
-      padding: 9px 0 11px;
-      font-family: inherit;
-      font-size: 13.5px;
-      font-weight: 400;
-      cursor: pointer;
-      white-space: nowrap;
-      transition: color 0.15s, border-color 0.15s;
-    }
-    .tab:hover { color: var(--ink-strong); }
-    .tab.active {
-      color: var(--ink-strong);
-      font-weight: 500;
-      border-bottom-color: var(--ink-strong);
-    }
-    .tab .tab-num {
-      font-size: 11.5px;
-      color: var(--muted);
-      margin-left: 3px;
-      font-variant-numeric: tabular-nums;
-    }
-
-    /* Minimalist Pinterest Masonry Wall */
-    main {
-      max-width: 1400px;
-      margin: 0 auto;
-      padding: 28px 20px 72px;
-    }
-    .masonry {
-      column-count: 2;
-      column-gap: 18px;
-    }
-    @media (min-width: 640px)  { .masonry { column-count: 3; column-gap: 24px; } }
-    @media (min-width: 1024px) { .masonry { column-count: 4; column-gap: 28px; } }
-    @media (min-width: 1320px) { .masonry { column-count: 5; column-gap: 28px; } }
-
-    .pin {
-      break-inside: avoid;
-      margin-bottom: 32px;
-      cursor: pointer;
-      display: block;
-      -webkit-tap-highlight-color: transparent;
-    }
-    .pin-img-wrap {
-      width: 100%;
-      border-radius: 6px;
-      overflow: hidden;
-      background: var(--surface);
-      position: relative;
-    }
-    .pin-img-wrap::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      border-radius: 6px;
-      box-shadow: inset 0 0 0 1px var(--img-border);
-      pointer-events: none;
-    }
-    .pin-img-wrap img {
-      width: 100%;
-      height: auto;
-      display: block;
-      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
-    }
-    .pin:hover .pin-img-wrap img {
-      transform: scale(1.022);
-      opacity: 0.94;
-    }
-    .pin-title {
-      margin-top: 10px;
-      font-family: "Source Serif 4", Georgia, Cambria, serif;
-      font-size: 16.5px;
-      font-weight: 600;
-      line-height: 1.28;
-      letter-spacing: -0.012em;
-      color: var(--ink-strong);
-      transition: opacity 0.15s;
-    }
-    .pin:hover .pin-title {
-      opacity: 0.68;
-    }
-
-    .empty {
-      text-align: center;
-      padding: 96px 16px;
-      color: var(--muted);
-      font-family: "Source Serif 4", Georgia, serif;
-      font-size: 18px;
-      font-style: italic;
-    }
-
-    /* Medium.com Editorial Article Modal */
-    .backdrop {
-      position: fixed;
-      inset: 0;
-      z-index: 60;
-      background: var(--backdrop);
-      display: none;
-      overflow-y: auto;
-      padding: 20px 12px 56px;
-    }
-    .backdrop.open { display: block; }
-    .modal {
-      max-width: 820px;
-      margin: 0 auto;
-      background: var(--bg);
-      border: 1px solid var(--border-strong);
-      border-radius: 8px;
-      overflow: hidden;
-      box-shadow: var(--modal-shadow);
-      animation: fadeUp 0.2s ease;
-    }
-    @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(8px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-
-    .modal-topbar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 14px 24px;
-      border-bottom: 1px solid var(--border);
-      font-size: 12.5px;
-      color: var(--muted);
-    }
-    .modal-topbar-actions {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .mono-btn {
-      border: 1px solid var(--border-strong);
-      background: transparent;
-      color: var(--ink);
-      padding: 5px 12px;
-      border-radius: 999px;
-      font-family: inherit;
-      font-size: 12px;
-      font-weight: 500;
-      cursor: pointer;
-      transition: background 0.15s, color 0.15s, border-color 0.15s;
-    }
-    .mono-btn:hover {
-      background: var(--ink-strong);
-      color: var(--bg);
-      border-color: var(--ink-strong);
-    }
-    .close-btn {
-      width: 32px;
-      height: 32px;
-      border-radius: 999px;
-      border: 1px solid var(--border-strong);
-      background: transparent;
-      color: var(--ink);
-      font-size: 16px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      transition: background 0.15s, color 0.15s;
-    }
-    .close-btn:hover {
-      background: var(--ink-strong);
-      color: var(--bg);
-      border-color: var(--ink-strong);
-    }
-
-    .article {
-      padding: 28px 22px 38px;
-      display: flex;
-      flex-direction: column;
-      gap: 28px;
-    }
-    @media (min-width: 640px) { .article { padding: 36px 48px 48px; } }
-
-    .article-header {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-    .kicker {
-      font-size: 11.5px;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--muted);
-    }
-    .article-title {
-      font-family: "Source Serif 4", Georgia, Cambria, serif;
-      font-size: 28px;
-      font-weight: 700;
-      line-height: 1.18;
-      letter-spacing: -0.025em;
-      color: var(--ink-strong);
-    }
-    @media (min-width: 640px) { .article-title { font-size: 36px; } }
-    .article-subtitle {
-      font-family: "Source Serif 4", Georgia, serif;
-      font-size: 17px;
-      line-height: 1.5;
-      color: var(--muted);
-    }
-    .article-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      padding-top: 8px;
-      border-top: 1px solid var(--border);
-      font-size: 12.5px;
-      color: var(--muted);
-    }
-
-    .article-hero {
-      width: 100%;
-      max-height: 440px;
-      object-fit: cover;
-      border-radius: 4px;
-      display: block;
-      background: var(--surface);
-      border: 1px solid var(--img-border);
-    }
-
-    /* Clean 2-column reading & cooking layout */
-    .cook-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 32px;
-    }
-    @media (min-width: 720px) {
-      .cook-grid {
-        grid-template-columns: 5fr 7fr;
-        gap: 40px;
-        align-items: start;
-      }
-    }
-
-    .sec-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding-bottom: 10px;
-      margin-bottom: 16px;
-      border-bottom: 1px solid var(--ink-strong);
-    }
-    .sec-head h2 {
-      font-family: "Source Serif 4", Georgia, serif;
-      font-size: 19px;
-      font-weight: 700;
-      letter-spacing: -0.015em;
-      color: var(--ink-strong);
-    }
-
-    .scaler {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 12px;
-      font-weight: 500;
-      color: var(--ink);
-      font-variant-numeric: tabular-nums;
-    }
-    .scaler button {
-      border: 1px solid var(--border-strong);
-      background: transparent;
-      color: var(--ink);
-      width: 24px;
-      height: 24px;
-      border-radius: 999px;
-      cursor: pointer;
-      font-size: 14px;
-      line-height: 1;
-      transition: background 0.15s, color 0.15s, border-color 0.15s;
-    }
-    .scaler button:hover {
-      background: var(--ink-strong);
-      color: var(--bg);
-      border-color: var(--ink-strong);
-    }
-
-    .ing-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      font-size: 14.5px;
-      line-height: 1.5;
-    }
-    .ing-list li label {
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      cursor: pointer;
-      color: var(--ink-body);
-    }
-    .ing-list li label strong {
-      color: var(--ink-strong);
-      font-weight: 600;
-    }
-    .ing-list input[type="checkbox"] {
-      margin-top: 4px;
-      width: 15px;
-      height: 15px;
-      accent-color: var(--ink-strong);
-      cursor: pointer;
-      flex-shrink: 0;
-    }
-    .ing-list li.done span {
-      text-decoration: line-through;
-      color: var(--muted);
-      opacity: 0.55;
-    }
-    .subhead {
-      font-size: 11px;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--muted);
-      margin-top: 12px;
-      margin-bottom: 2px;
-    }
-
-    .step-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 18px;
-    }
-    .step-item {
-      display: grid;
-      grid-template-columns: 28px 1fr;
-      gap: 12px;
-      cursor: pointer;
-      padding-bottom: 16px;
-      border-bottom: 1px solid var(--border);
-      transition: opacity 0.18s;
-    }
-    .step-item:last-child { border-bottom: none; padding-bottom: 0; }
-    .step-item.done { opacity: 0.38; text-decoration: line-through; }
-    .step-num {
-      font-family: "Source Serif 4", Georgia, serif;
-      font-size: 17px;
-      font-weight: 700;
-      color: var(--ink-strong);
-      line-height: 1.45;
-      font-variant-numeric: tabular-nums;
-    }
-    .step-text {
-      font-family: "Source Serif 4", Georgia, Cambria, serif;
-      font-size: 16px;
-      line-height: 1.65;
-      color: var(--ink-body);
-    }
-    .step-text strong {
-      font-family: "Inter", sans-serif;
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--ink-strong);
-    }
-
-    /* Editorial Nutrition Strip */
-    .nutr-strip {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 20px;
-      padding: 14px 0;
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-    }
-    .nutr-item {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-    }
-    .nutr-val {
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--ink-strong);
-      font-variant-numeric: tabular-nums;
-    }
-    .nutr-lbl {
-      font-size: 11.5px;
-      color: var(--muted);
-    }
-
-    /* Medium Blockquote Style Tips */
-    .tips {
-      border-left: 3px solid var(--ink-strong);
-      padding: 4px 0 4px 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      font-family: "Source Serif 4", Georgia, serif;
-      font-size: 15.5px;
-      line-height: 1.55;
-      color: var(--muted);
-    }
-    .tips strong {
-      color: var(--ink-strong);
-      font-style: normal;
-    }
-    .tips a, .article-footer a {
-      color: var(--ink-strong);
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
-
-    .article-footer {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding-top: 18px;
-      border-top: 1px solid var(--border);
-      font-size: 12.5px;
-      color: var(--muted);
-    }
-  </style>
 </head>
 <body>
   <header>
     <div class="header-top">
-      <a class="brand" href="#" onclick="resetFilters(); return false;">
+      <a class="brand" href="#" onclick="resetToGallery(); return false;">
         <span class="brand-wordmark">Rezepte</span>
-        <span class="brand-count" id="count-badge">49</span>
+        <span class="brand-count" id="count-badge">51</span>
       </a>
 
-      <div class="search-wrap">
-        <span class="search-icon" aria-hidden="true">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
-          </svg>
-        </span>
-        <input id="search" type="search" placeholder="Suchen" oninput="renderGrid()" />
-      </div>
+      <nav class="primary-nav" aria-label="Hauptnavigation">
+        <button class="nav-pill active" id="nav-galerie" onclick="switchView('galerie')">Galerie</button>
+        <button class="nav-pill" id="nav-wochenplan" onclick="switchView('wochenplan')">
+          Wochenplan <span class="pill-badge" id="plan-badge"></span>
+        </button>
+        <button class="nav-pill" id="nav-einkaufsliste" onclick="switchView('einkaufsliste')">
+          Einkaufsliste <span class="pill-badge" id="shop-badge"></span>
+        </button>
+      </nav>
 
-      <button class="theme-btn" id="theme-btn" onclick="toggleTheme()" title="Hell-/Dunkelmodus" aria-label="Farbschema wechseln"></button>
+      <div class="header-right">
+        <div class="search-wrap" id="search-wrap">
+          <span class="search-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+            </svg>
+          </span>
+          <input id="search" type="search" placeholder="Suchen" oninput="renderGrid()" />
+        </div>
+
+        <button class="icon-btn" id="settings-btn" onclick="openSettings()" title="GitHub Sync & Bring! Einstellungen" aria-label="Einstellungen">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+          </svg>
+          <span class="sync-dot" aria-hidden="true"></span>
+        </button>
+
+        <button class="icon-btn" id="theme-btn" onclick="toggleTheme()" title="Hell-/Dunkelmodus" aria-label="Farbschema wechseln"></button>
+      </div>
     </div>
     <nav class="tabs-bar" id="tabs" aria-label="Kategorien"></nav>
   </header>
 
   <main>
-    <div id="empty" class="empty" style="display:none;">Keine passenden Rezepte gefunden.</div>
-    <div id="grid" class="masonry"></div>
+    <!-- ===== VIEW 1: GALERIE ===== -->
+    <section id="view-galerie" class="view-section active">
+      <div id="empty" class="empty" style="display:none;">Keine passenden Rezepte gefunden.</div>
+      <div id="grid" class="masonry"></div>
+    </section>
+
+    <!-- ===== VIEW 2: WOCHENPLAN ===== -->
+    <section id="view-wochenplan" class="view-section">
+      <div class="section-header">
+        <div class="section-title-group">
+          <h1>Wochenplan</h1>
+          <p>Klicke auf eine Karte, um ein Gericht auszutauschen oder eigenen Freitext (z. B. Eier) einzutragen.</p>
+        </div>
+        <div class="section-toolbar">
+          <select id="template-select" class="mono-select" onchange="applyTemplate(this.value)" aria-label="Wochenplan-Vorlage">
+            <option value="standard">Vorlage: Mo–Fr 1 + Salat · Sa/So 2</option>
+            <option value="weekend3">Vorlage: Mo–Fr 1 + Salat · Sa/So 3 (inkl. Frühstück)</option>
+            <option value="compact">Vorlage: Kompakt (1 Gericht/Tag)</option>
+            <option value="empty">Vorlage: Leer (Selbst planen)</option>
+          </select>
+          <button class="mono-btn" onclick="autoFillPlan(false)">↻ Automatisch füllen</button>
+          <button class="mono-btn" onclick="autoFillPlan(true)" title="Alle Felder neu auslosen">🎲 Neu würfeln</button>
+          <button class="mono-btn" onclick="clearPlan()">Leeren</button>
+          <button class="mono-btn primary" onclick="switchView('einkaufsliste')">Einkaufsliste →</button>
+        </div>
+      </div>
+
+      <div id="week-grid" class="week-grid"></div>
+    </section>
+
+    <!-- ===== VIEW 3: EINKAUFSLISTE ===== -->
+    <section id="view-einkaufsliste" class="view-section">
+      <div class="shop-layout">
+        <div class="section-header">
+          <div class="section-title-group">
+            <h1>Einkaufsliste</h1>
+            <p id="shop-subtitle">Summiert in praktischen Einkaufs-Einheiten (1, 2, 3) direkt aus deinem Wochenplan.</p>
+          </div>
+          <div class="section-toolbar">
+            <label class="shop-toggle-label">
+              <input type="checkbox" id="show-exact-toggle" onchange="toggleExactDetails(this.checked)" />
+              Mengen (g/ml) anzeigen
+            </label>
+            <button class="mono-btn sm" onclick="selectAllShopping(true)">Alle</button>
+            <button class="mono-btn sm" onclick="selectAllShopping(false)">Keine</button>
+            <button class="mono-btn sm" onclick="resetShoppingOverrides()">↻ Neu berechnen</button>
+          </div>
+        </div>
+
+        <form class="shop-add-form" onsubmit="addCustomShoppingItem(event)">
+          <input id="custom-shop-input" type="text" placeholder="Eigenen Artikel hinzufügen (z. B. 6 Eier, 1 Brot, 2 Bananen)…" />
+          <button type="submit" class="mono-btn">+ Hinzufügen</button>
+        </form>
+
+        <div id="shop-empty" class="empty" style="display:none;">
+          Dein Wochenplan ist noch leer. Fülle zuerst den Wochenplan oder füge oben eigene Artikel hinzu.
+        </div>
+
+        <div id="shop-groups" class="shop-groups"></div>
+
+        <div id="bring-bar" class="bring-bar" style="display:none;">
+          <div class="bring-status" id="bring-status">Nur ausgewählte Artikel werden übertragen.</div>
+          <div class="section-toolbar">
+            <button class="mono-btn" onclick="copyShoppingList(this)">Liste kopieren</button>
+            <button class="mono-btn" onclick="shareShoppingList()">Teilen</button>
+            <button class="mono-btn primary" id="bring-send-btn" onclick="sendSelectedToBring()">
+              An Bring! senden
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
+  <!-- ===== RECIPE ARTICLE MODAL ===== -->
   <div id="backdrop" class="backdrop" onclick="if(event.target===this) closeModal()">
     <div class="modal" role="dialog" aria-modal="true">
       <div class="modal-topbar">
-        <span id="m-topbar-cat"></span>
+        <div class="modal-topbar-left">
+          <select id="m-cat-select" class="mono-select" onchange="moveActiveRecipeCategory(this.value)" aria-label="Kategorie ändern"></select>
+          <button id="m-promote-btn" class="mono-btn sm primary" style="display:none;" onclick="moveActiveRecipeCategory('Hauptspeise')">✓ Getestet → Hauptspeise</button>
+        </div>
         <div class="modal-topbar-actions">
-          <button id="share-btn" class="mono-btn" onclick="copyRecipeLink(this)">Link teilen</button>
+          <a id="m-bring-link" class="mono-btn sm" href="#" target="_blank" rel="noopener">In Bring! ↗</a>
+          <button id="share-btn" class="mono-btn sm" onclick="copyRecipeLink(this)">Link teilen</button>
           <button class="close-btn" onclick="closeModal()" aria-label="Schließen">✕</button>
         </div>
       </div>
@@ -629,240 +149,91 @@
     </div>
   </div>
 
-  <script>
-    const SUN_SVG = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>';
-    const MOON_SVG = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>';
-
-    function applyTheme(theme) {
-      document.documentElement.setAttribute('data-theme', theme);
-      localStorage.setItem('rezepte_bw_theme', theme);
-      document.getElementById('theme-btn').innerHTML = theme === 'dark' ? SUN_SVG : MOON_SVG;
-      document.getElementById('meta-theme-color').setAttribute('content', theme === 'dark' ? '#111111' : '#FFFFFF');
-    }
-    function toggleTheme() {
-      const cur = document.documentElement.getAttribute('data-theme') || 'light';
-      applyTheme(cur === 'dark' ? 'light' : 'dark');
-    }
-    applyTheme(localStorage.getItem('rezepte_bw_theme') || 'light');
-
-    let allRecipes = [];
-    let activeCategory = 'Alle';
-    let activeRecipe = null;
-    let baseServings = 4;
-    let currentScale = 1;
-
-    function esc(s) {
-      return String(s || '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
-    }
-
-    function mdInline(s) {
-      return esc(s)
-        .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
-        .replace(/\*(.+?)\*/g, '<em>$1</em>')
-        .replace(/\[([^\]]+)\]\((https?:\/\/[^\)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
-    }
-
-    function scaleLine(text, factor) {
-      if (factor === 1) return text;
-      return text.replace(/\*\*([0-9]+(?:[.,][0-9]+)?(?:\s?[–-]\s?[0-9]+(?:[.,][0-9]+)?)?)([^*]*)\*\*/g, (_, nums, rest) => {
-        const scaled = nums.replace(/[0-9]+(?:[.,][0-9]+)?/g, n => {
-          const v = parseFloat(n.replace(',', '.')) * factor;
-          const r = Math.round(v * 4) / 4;
-          return Number.isInteger(r) ? String(r) : String(r).replace('.', ',');
-        });
-        return `**${scaled}${rest}**`;
-      });
-    }
-
-    function resetFilters() {
-      activeCategory = 'Alle';
-      document.getElementById('search').value = '';
-      renderTabs();
-      renderGrid();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-
-    function renderTabs() {
-      const counts = {};
-      allRecipes.forEach(r => { counts[r.kategorie] = (counts[r.kategorie] || 0) + 1; });
-      const cats = ['Alle', ...Object.keys(counts).sort((a, b) => counts[b] - counts[a])];
-      document.getElementById('tabs').innerHTML = cats.map(c => {
-        const cls = c === activeCategory ? 'tab active' : 'tab';
-        const cnt = c === 'Alle' ? allRecipes.length : counts[c];
-        return `<button class="${cls}" onclick="setCategory('${c.replace(/'/g, "\\'")}')">${esc(c)}<span class="tab-num">${cnt}</span></button>`;
-      }).join('');
-    }
-
-    function setCategory(cat) {
-      activeCategory = cat;
-      renderTabs();
-      renderGrid();
-    }
-
-    function renderGrid() {
-      const q = (document.getElementById('search').value || '').trim().toLowerCase();
-      const filtered = allRecipes.filter(r => {
-        if (activeCategory !== 'Alle' && r.kategorie !== activeCategory) return false;
-        if (!q) return true;
-        return r._search.includes(q);
-      });
-
-      document.getElementById('count-badge').textContent = `${filtered.length}`;
-      const grid = document.getElementById('grid');
-      const empty = document.getElementById('empty');
-
-      if (!filtered.length) {
-        grid.innerHTML = '';
-        empty.style.display = 'block';
-        return;
-      }
-      empty.style.display = 'none';
-
-      grid.innerHTML = filtered.map(r => `
-        <article class="pin" onclick="openRecipe('${r.slug}')">
-          <div class="pin-img-wrap">
-            <img src="${r.thumb}" width="${r.w}" height="${r.h}" alt="${esc(r.titel)}" loading="lazy" decoding="async" />
-          </div>
-          <h2 class="pin-title">${esc(r.titel)}</h2>
-        </article>
-      `).join('');
-    }
-
-    function openRecipe(slug, pushHash = true) {
-      const r = allRecipes.find(x => x.slug === slug);
-      if (!r) return;
-      activeRecipe = r;
-      const m = String(r.portionen || '4').match(/\d+/);
-      baseServings = m ? Math.max(1, parseInt(m[0], 10)) : 4;
-      currentScale = 1;
-      document.getElementById('share-btn').textContent = 'Link teilen';
-      document.getElementById('m-topbar-cat').textContent = r.kategorie;
-
-      drawModal();
-      const bd = document.getElementById('backdrop');
-      bd.classList.add('open');
-      bd.scrollTop = 0;
-      document.body.style.overflow = 'hidden';
-      if (pushHash && location.hash !== '#' + slug) {
-        history.pushState(null, '', '#' + slug);
-      }
-    }
-
-    function closeModal(popHash = true) {
-      document.getElementById('backdrop').classList.remove('open');
-      document.body.style.overflow = '';
-      if (popHash && location.hash) {
-        history.pushState(null, '', location.pathname + location.search);
-      }
-    }
-
-    window.addEventListener('hashchange', () => {
-      const slug = location.hash.replace(/^#/, '');
-      if (slug) openRecipe(slug, false);
-      else closeModal(false);
-    });
-    document.addEventListener('keydown', e => {
-      if (e.key === 'Escape') closeModal();
-      if (e.key === '/' && document.activeElement.tagName !== 'INPUT') {
-        e.preventDefault();
-        document.getElementById('search').focus();
-      }
-    });
-
-    function changePortions(delta) {
-      const next = Math.max(1, Math.min(24, Math.round(baseServings * currentScale) + delta));
-      currentScale = next / baseServings;
-      drawModal();
-    }
-
-    function copyRecipeLink(btn) {
-      navigator.clipboard?.writeText(location.href);
-      btn.textContent = 'Kopiert ✓';
-      setTimeout(() => { btn.textContent = 'Link teilen'; }, 1600);
-    }
-
-    function drawModal() {
-      const r = activeRecipe;
-      const shownPortions = Math.round(baseServings * currentScale);
-
-      const metaParts = [];
-      if (r.prep) metaParts.push(`Vorbereitung ${r.prep} Min.`);
-      if (r.cook) metaParts.push(`Kochzeit ${r.cook} Min.`);
-      if (r.total && !r.prep && !r.cook) metaParts.push(`Gesamtzeit ${r.total} Min.`);
-      if (r.kcal) metaParts.push(`${r.kcal} kcal / Portion`);
-
-      const ingHtml = (r.zutaten || []).map(z => {
-        if (z.startsWith('### ')) return `<li class="subhead">${esc(z.slice(4))}</li>`;
-        return `<li><label><input type="checkbox" onchange="this.closest('li').classList.toggle('done', this.checked)" /><span>${mdInline(scaleLine(z, currentScale))}</span></label></li>`;
-      }).join('');
-
-      let stepIdx = 0;
-      const stepHtml = (r.schritte || []).map(s => {
-        if (s.startsWith('### ')) { stepIdx = 0; return `<div class="subhead">${esc(s.slice(4))}</div>`; }
-        stepIdx++;
-        const numStr = String(stepIdx).padStart(2, '0');
-        return `<li class="step-item" onclick="this.classList.toggle('done')"><span class="step-num">${numStr}</span><div class="step-text">${mdInline(s)}</div></li>`;
-      }).join('');
-
-      const nutrHtml = (r.naehrwerte && r.naehrwerte.length)
-        ? `<div class="nutr-strip">${r.naehrwerte.map(n => `<div class="nutr-item"><span class="nutr-val">${esc(n.value)}</span><span class="nutr-lbl">${esc(n.label)}</span></div>`).join('')}</div>`
-        : '';
-
-      const tipsHtml = (r.tipps && r.tipps.length)
-        ? `<div class="tips">${r.tipps.map(t => `<div>${mdInline(t)}</div>`).join('')}</div>`
-        : '';
-
-      document.getElementById('m-body').innerHTML = `
-        <header class="article-header">
-          <div class="kicker">${esc(r.kategorie)}</div>
-          <h1 class="article-title">${esc(r.titel)}</h1>
-          ${r.intro ? `<p class="article-subtitle">${esc(r.intro)}</p>` : ''}
-          ${metaParts.length ? `<div class="article-meta">${metaParts.map(p => `<span>${esc(p)}</span>`).join('<span>·</span>')}</div>` : ''}
-        </header>
-
-        <img class="article-hero" src="${r.img}" alt="${esc(r.titel)}" />
-
-        <div class="cook-grid">
-          <section>
-            <div class="sec-head">
-              <h2>Zutaten</h2>
-              <span class="scaler">
-                <button onclick="changePortions(-1)" aria-label="Weniger">−</button>
-                <span>${shownPortions} Port.</span>
-                <button onclick="changePortions(1)" aria-label="Mehr">+</button>
-              </span>
-            </div>
-            <ul class="ing-list">${ingHtml}</ul>
-          </section>
-
-          <section>
-            <div class="sec-head"><h2>Zubereitung</h2></div>
-            <ol class="step-list">${stepHtml}</ol>
-          </section>
+  <!-- ===== MEAL SLOT PICKER MODAL ===== -->
+  <div id="picker-backdrop" class="backdrop" onclick="if(event.target===this) closePicker()">
+    <div class="modal modal-sm" role="dialog" aria-modal="true">
+      <div class="modal-topbar">
+        <strong id="picker-title" style="color:var(--ink-strong);">Mahlzeit wählen</strong>
+        <div class="modal-topbar-actions">
+          <button class="mono-btn sm" onclick="pickRandomForCurrentSlot()">🎲 Zufällig</button>
+          <button class="close-btn" onclick="closePicker()" aria-label="Schließen">✕</button>
+        </div>
+      </div>
+      <div class="modal-body-pad">
+        <div class="modal-tabs">
+          <button class="modal-tab active" id="ptab-recipe" onclick="switchPickerTab('recipe')">Rezept wählen</button>
+          <button class="modal-tab" id="ptab-text" onclick="switchPickerTab('text')">Freitext eingeben</button>
         </div>
 
-        ${nutrHtml}
-        ${tipsHtml}
+        <div id="picker-pane-recipe" style="display:flex;flex-direction:column;gap:12px;">
+          <input id="picker-search" class="picker-search" type="search" placeholder="Rezept suchen (z. B. Gulasch, Curry, Salat)…" oninput="renderPickerList()" />
+          <div id="picker-cats" class="picker-cats"></div>
+          <div id="picker-list" class="picker-list"></div>
+        </div>
 
-        <footer class="article-footer">
-          <div>${r.quelle ? `<a href="${esc(r.quelle)}" target="_blank" rel="noopener">Originalquelle öffnen ↗</a>` : ''}</div>
-          <span>${esc(r.plattform || '')}</span>
-        </footer>
-      `;
-    }
+        <form id="picker-pane-text" style="display:none;flex-direction:column;gap:14px;" onsubmit="saveCustomSlotText(event)">
+          <div class="field-group">
+            <label for="picker-custom-title">Was gibt es zu essen?</label>
+            <input id="picker-custom-title" type="text" placeholder="z. B. Eier, Rührei mit Brot, Reste essen…" required />
+          </div>
+          <div class="field-group">
+            <label for="picker-custom-shop">Optional: Artikel für Einkaufsliste (Komma-getrennt)</label>
+            <input id="picker-custom-shop" type="text" placeholder="z. B. 6 Eier, 1 Brot" />
+            <span class="field-hint">Wenn du hier etwas einträgst, erscheint es automatisch auf deiner Einkaufsliste.</span>
+          </div>
+          <div style="display:flex;justify-content:flex-end;gap:8px;">
+            <button type="button" class="mono-btn" onclick="closePicker()">Abbrechen</button>
+            <button type="submit" class="mono-btn primary">Speichern</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
 
-    fetch('data/recipes.json')
-      .then(res => res.json())
-      .then(data => {
-        allRecipes = data.map(r => ({
-          ...r,
-          _search: [r.titel, r.kategorie, ...(r.tags || []), ...(r.zutaten || [])].join(' ').toLowerCase()
-        }));
-        renderTabs();
-        renderGrid();
-        const initialSlug = location.hash.replace(/^#/, '');
-        if (initialSlug) openRecipe(initialSlug, false);
-      });
-  </script>
+  <!-- ===== GITHUB SYNC & BRING! SETTINGS MODAL ===== -->
+  <div id="settings-backdrop" class="backdrop" onclick="if(event.target===this) closeSettings()">
+    <div class="modal modal-sm" role="dialog" aria-modal="true">
+      <div class="modal-topbar">
+        <strong style="color:var(--ink-strong);">GitHub Sync &amp; Bring!</strong>
+        <button class="close-btn" onclick="closeSettings()" aria-label="Schließen">✕</button>
+      </div>
+      <div class="modal-body-pad">
+        <div class="field-group">
+          <label for="set-gh-token">GitHub Fine-Grained Token (nur lokal in diesem Browser)</label>
+          <input id="set-gh-token" type="password" placeholder="github_pat_…" autocomplete="off" />
+          <span class="field-hint">
+            Ermöglicht <b>dauerhaftes Verschieben von Kategorien</b> (direkt in <code>mirzawork/rezepte</code>) und <b>1-Klick-Übertragung an Bring!</b> (über dein privates <code>mirzawork/rezepte-inbox</code>).
+          </span>
+        </div>
+
+        <div class="field-group">
+          <label for="set-bring-list">Optional: Bring! Listenname (leer = Standardliste)</label>
+          <input id="set-bring-list" type="text" placeholder="z. B. Einkaufen" />
+        </div>
+
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+          <button class="mono-btn sm" onclick="testGitHubConnection()">Verbindung testen</button>
+          <div style="display:flex;gap:8px;">
+            <button class="mono-btn sm" onclick="clearSettings()">Trennen</button>
+            <button class="mono-btn sm primary" onclick="saveSettings()">Speichern</button>
+          </div>
+        </div>
+        <div id="settings-status" class="field-hint"></div>
+
+        <div class="setup-box">
+          <strong>Einmalige Einrichtung (ca. 2 Minuten):</strong>
+          <ol>
+            <li>Auf GitHub unter <b>Settings → Developer settings → Fine-grained tokens</b> neuen Token erstellen für <code>mirzawork/rezepte</code> (<i>Contents: Read &amp; write</i>) und <code>mirzawork/rezepte-inbox</code> (<i>Actions: Read &amp; write</i>).</li>
+            <li>In deinem privaten Repo <code>mirzawork/rezepte-inbox</code> unter <b>Settings → Secrets → Actions</b> deine Bring!-Daten als <code>BRING_EMAIL</code> und <code>BRING_PASSWORD</code> hinterlegen.</li>
+            <li>Token oben einfügen &amp; speichern — fertig!</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
 </body>
 </html>
