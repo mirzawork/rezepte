@@ -20,8 +20,8 @@ fett_g: null
 bild: "Bilder/traditionelle-sarma.jpg"
 bild_drive_id: "1SfzvQjkjyZqEJY03XUFhxcBfJ_Me83A6"
 bild_typ: "original"
-quelle_url: "https://prijatno.ai.studio/"
-quelle_plattform: "prijatno.ai.studio"
+quelle_url: null
+quelle_plattform: "Eigene Sammlung"
 hinzugefuegt: "2026-12-12"
 anpassungen: "Ohne Schweinefleisch: reines Rinderhackfleisch (oder Rind/Geflügel gemischt); optionalen Räucherspeck durch geräuchertes Rindfleisch (Suho meso) oder Putenbacon ersetzt"
 ---
@@ -40,7 +40,7 @@ anpassungen: "Ohne Schweinefleisch: reines Rinderhackfleisch (oder Rind/Geflüge
 | **Vorbereitung** | 60 Min. |
 | **Kochzeit** | 120 Min. |
 | **Gesamtzeit** | 180 Min. |
-| **Quelle** | [prijatno.ai.studio](https://prijatno.ai.studio/) |
+| **Quelle** | Eigene Sammlung |
 | **Bild in Drive** | [traditionelle-sarma.jpg](https://drive.google.com/file/d/1SfzvQjkjyZqEJY03XUFhxcBfJ_Me83A6/view) |
 
 ---

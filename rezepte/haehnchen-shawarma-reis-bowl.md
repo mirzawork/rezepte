@@ -20,8 +20,8 @@ fett_g: null
 bild: "Bilder/haehnchen-shawarma-reis-bowl.jpg"
 bild_drive_id: "1wyzN2ibPk19bjqcNZYq9LGEmwKvhuAOR"
 bild_typ: "original"
-quelle_url: "https://prijatno.ai.studio/"
-quelle_plattform: "prijatno.ai.studio"
+quelle_url: "https://cooking.guru/share/7645986059133734162"
+quelle_plattform: "CookingGuru / TikTok"
 hinzugefuegt: "2026-12-12"
 anpassungen: "Tassen-Angaben (Cups) ins metrische System (g / ml) umgerechnet"
 ---
@@ -40,7 +40,7 @@ anpassungen: "Tassen-Angaben (Cups) ins metrische System (g / ml) umgerechnet"
 | **Vorbereitung** | 30 Min. |
 | **Kochzeit** | 25 Min. |
 | **Gesamtzeit** | 55 Min. |
-| **Quelle** | [prijatno.ai.studio](https://prijatno.ai.studio/) |
+| **Quelle** | [CookingGuru / TikTok](https://cooking.guru/share/7645986059133734162) |
 | **Bild in Drive** | [haehnchen-shawarma-reis-bowl.jpg](https://drive.google.com/file/d/1wyzN2ibPk19bjqcNZYq9LGEmwKvhuAOR/view) |
 
 ---

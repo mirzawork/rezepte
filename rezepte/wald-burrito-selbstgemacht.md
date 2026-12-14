@@ -22,7 +22,7 @@ bild: "Bilder/wald-burrito-selbstgemacht.jpg"
 bild_drive_id: "1AmllxadfwKW3pYlApb60GvEb2j3QOw0a"
 bild_typ: "original"
 quelle_url: "https://www.youtube.com/watch?v=knNkD1afpik"
-quelle_plattform: "YouTube (AlmazanKitchen) / prijatno.ai.studio"
+quelle_plattform: "YouTube · AlmazanKitchen"
 hinzugefuegt: "2026-12-12"
 anpassungen: "Schweineschmalz im Tortillateig durch Pflanzenöl ersetzt"
 ---
@@ -41,7 +41,7 @@ anpassungen: "Schweineschmalz im Tortillateig durch Pflanzenöl ersetzt"
 | **Vorbereitung** | 30 Min. |
 | **Kochzeit** | 20 Min. |
 | **Gesamtzeit** | 50 Min. |
-| **Quelle** | [YouTube (AlmazanKitchen) / prijatno.ai.studio](https://www.youtube.com/watch?v=knNkD1afpik) |
+| **Quelle** | [YouTube · AlmazanKitchen](https://www.youtube.com/watch?v=knNkD1afpik) |
 | **Bild in Drive** | [wald-burrito-selbstgemacht.jpg](https://drive.google.com/file/d/1AmllxadfwKW3pYlApb60GvEb2j3QOw0a/view) |
 
 ---

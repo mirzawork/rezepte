@@ -20,8 +20,8 @@ fett_g: null
 bild: "Bilder/bosnische-pita-sirnica.jpg"
 bild_drive_id: "1ZMV0QGhPPEwFtTunucbhx97xY8OsjaDk"
 bild_typ: "original"
-quelle_url: "https://prijatno.ai.studio/"
-quelle_plattform: "prijatno.ai.studio"
+quelle_url: "https://www.coolinarika.com/recept/pita-sirnica-66b83644-f5c0-11ef-a98f-5ef010537e0d"
+quelle_plattform: "Coolinarika"
 hinzugefuegt: "2026-12-12"
 anpassungen: "Keine"
 ---
@@ -40,7 +40,7 @@ anpassungen: "Keine"
 | **Vorbereitung** | 60 Min. |
 | **Kochzeit** | 40 Min. |
 | **Gesamtzeit** | 100 Min. |
-| **Quelle** | [prijatno.ai.studio](https://prijatno.ai.studio/) |
+| **Quelle** | [Coolinarika](https://www.coolinarika.com/recept/pita-sirnica-66b83644-f5c0-11ef-a98f-5ef010537e0d) |
 | **Bild in Drive** | [bosnische-pita-sirnica.jpg](https://drive.google.com/file/d/1ZMV0QGhPPEwFtTunucbhx97xY8OsjaDk/view) |
 
 ---

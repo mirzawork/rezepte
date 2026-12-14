@@ -19,8 +19,8 @@ fett_g: null
 bild: "Bilder/punjene-paprike-in-tomatensosse.jpg"
 bild_drive_id: "1m62lUxfsuh9YdZ3Fga_pU4tg_7korB30"
 bild_typ: "original"
-quelle_url: "https://prijatno.ai.studio/"
-quelle_plattform: "prijatno.ai.studio"
+quelle_url: "https://www.coolinarika.com/recept/punjene-paprike-c829acc6-16eb-11f1-9168-cac95adc36e2"
+quelle_plattform: "Coolinarika"
 hinzugefuegt: "2026-12-12"
 anpassungen: "Keine"
 ---
@@ -39,7 +39,7 @@ anpassungen: "Keine"
 | **Vorbereitung** | 40 Min. |
 | **Kochzeit** | 50 Min. |
 | **Gesamtzeit** | 90 Min. |
-| **Quelle** | [prijatno.ai.studio](https://prijatno.ai.studio/) |
+| **Quelle** | [Coolinarika](https://www.coolinarika.com/recept/punjene-paprike-c829acc6-16eb-11f1-9168-cac95adc36e2) |
 | **Bild in Drive** | [punjene-paprike-in-tomatensosse.jpg](https://drive.google.com/file/d/1m62lUxfsuh9YdZ3Fga_pU4tg_7korB30/view) |
 
 ---

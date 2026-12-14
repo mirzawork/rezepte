@@ -55,6 +55,9 @@ let currentScale = 1;
 
 // Persisted local overrides & state
 let catOverrides = loadJSON('rezepte_cat_overrides', {});
+let ingOverrides = loadJSON('rezepte_ing_overrides', {});
+let isEditingIngredients = false;
+let ingDraft = [];
 let weekPlan = loadJSON('rezepte_wochenplan_v2', null);
 let shopState = loadJSON('rezepte_shop_state_v1', { checked: {}, qtyOverride: {}, customItems: [], showExact: false });
 let pickerTarget = null; // { dayKey, slotId }
@@ -201,6 +204,8 @@ function openRecipe(slug, pushHash = true) {
   const r = allRecipes.find(x => x.slug === slug);
   if (!r) return;
   activeRecipe = r;
+  isEditingIngredients = false;
+  ingDraft = [];
   const m = String(r.portionen || '4').match(/\d+/);
   baseServings = m ? Math.max(1, parseInt(m[0], 10)) : 4;
   currentScale = 1;
@@ -338,6 +343,189 @@ async function commitCategoryChangeToGitHub(token, slug, newCat) {
   }
 }
 
+/* ===== INLINE INGREDIENT EDITOR + MARKDOWN (.md) SYNC ===== */
+function hashZutaten(arr) {
+  return JSON.stringify(arr || []);
+}
+
+function stripIngMarkdown(line) {
+  const s = String(line || '').trim();
+  if (s.startsWith('### ')) return s;
+  return s.replace(/\*\*(.+?)\*\*/g, '$1');
+}
+
+function formatIngForMarkdown(raw) {
+  let s = String(raw || '').trim();
+  if (!s) return '';
+  if (s.startsWith('### ')) return s;
+  s = s.replace(/^[-*•]\s+/, '').trim();
+  if (!s) return '';
+  if (s.includes('**')) return s;
+
+  // Auto-bold leading quantity (+ optional cooking unit) so .md stays consistent & scalable
+  const m = s.match(/^([0-9]+(?:[.,/][0-9]+)?(?:\s?[–-]\s?[0-9]+(?:[.,/][0-9]+)?)?(?:\s*(?:kg|g|gr|mg|l|ml|dl|EL|TL|Prise[n]?|Bund|Päckchen|Pck\.?|Dose[n]?|Glas|Gläser|Becher|Stück|Stk\.?|Zehe[n]?|Scheibe[n]?|Tasse[n]?|Handvoll|Zweig[e]?|Blatt|Blätter|Packung(?:en)?))?)\s+(.+)$/i);
+  if (m) {
+    return `**${m[1].trim()}** ${m[2].trim()}`;
+  }
+  return s;
+}
+
+function replaceMarkdownIngredientsSection(mdText, newZutaten) {
+  const eol = mdText.includes('\r\n') ? '\r\n' : '\n';
+  const lines = mdText.split(/\r?\n/);
+  const startIdx = lines.findIndex(l => /^##\s+Zutaten\s*$/i.test(l.trim()));
+  const formatted = (newZutaten || []).map(z => z.startsWith('### ') ? z : `- ${z}`);
+
+  if (startIdx === -1) {
+    return mdText.trimEnd() + eol + eol + '## Zutaten' + eol + eol + formatted.join(eol) + eol;
+  }
+
+  let endIdx = lines.length;
+  for (let i = startIdx + 1; i < lines.length; i++) {
+    if (/^##\s+/.test(lines[i])) {
+      endIdx = i;
+      break;
+    }
+  }
+
+  // Preserve an optional horizontal rule `---` right before the next ## heading
+  let separatorLines = [];
+  let scan = endIdx - 1;
+  while (scan > startIdx && lines[scan].trim() === '') scan--;
+  if (scan > startIdx && lines[scan].trim() === '---') {
+    separatorLines = ['', '---', ''];
+  } else {
+    separatorLines = [''];
+  }
+
+  const replacement = ['## Zutaten', '', ...formatted, ...separatorLines];
+  const merged = [...lines.slice(0, startIdx), ...replacement, ...lines.slice(endIdx)];
+  return merged.join(eol);
+}
+
+async function commitIngredientsChangeToGitHub(token, slug, newZutaten) {
+  const mdPath = `/repos/${GITHUB_OWNER}/${REZEPTE_REPO}/contents/rezepte/${encodeURIComponent(slug)}.md`;
+  const mdFile = await ghApi(mdPath, token);
+  const mdText = base64ToUtf8(mdFile.content);
+  const updatedMd = replaceMarkdownIngredientsSection(mdText, newZutaten);
+  if (updatedMd !== mdText) {
+    await ghApi(mdPath, token, {
+      method: 'PUT',
+      body: JSON.stringify({
+        message: `Zutaten bearbeitet: ${slug}`,
+        content: utf8ToBase64(updatedMd),
+        sha: mdFile.sha,
+      }),
+    });
+  }
+
+  const jsonPath = `/repos/${GITHUB_OWNER}/${REZEPTE_REPO}/contents/data/recipes.json`;
+  const jsonFile = await ghApi(jsonPath, token);
+  const list = JSON.parse(base64ToUtf8(jsonFile.content));
+  let changed = false;
+  for (const item of list) {
+    if (item.slug === slug) {
+      item.zutaten = newZutaten;
+      changed = true;
+    }
+  }
+  if (changed) {
+    await ghApi(jsonPath, token, {
+      method: 'PUT',
+      body: JSON.stringify({
+        message: `recipes.json aktualisiert: Zutaten ${slug}`,
+        content: utf8ToBase64(JSON.stringify(list)),
+        sha: jsonFile.sha,
+      }),
+    });
+  }
+}
+
+function startEditIngredients() {
+  if (!activeRecipe) return;
+  isEditingIngredients = true;
+  ingDraft = (activeRecipe.zutaten || []).map(stripIngMarkdown);
+  drawModal();
+  const firstInput = document.querySelector('.ing-edit-input');
+  if (firstInput) firstInput.focus();
+}
+
+function cancelEditIngredients() {
+  isEditingIngredients = false;
+  ingDraft = [];
+  drawModal();
+}
+
+function updateIngDraftItem(idx, value) {
+  if (idx >= 0 && idx < ingDraft.length) {
+    ingDraft[idx] = value;
+  }
+}
+
+function deleteIngDraftItem(idx) {
+  if (idx >= 0 && idx < ingDraft.length) {
+    ingDraft.splice(idx, 1);
+    drawModal();
+  }
+}
+
+function addIngDraftItem() {
+  const input = document.getElementById('ing-new-input');
+  if (!input) return;
+  const val = input.value.trim();
+  if (!val) {
+    input.focus();
+    return;
+  }
+  ingDraft.push(val);
+  drawModal();
+  const nextInput = document.getElementById('ing-new-input');
+  if (nextInput) nextInput.focus();
+}
+
+async function saveActiveRecipeIngredients() {
+  if (!activeRecipe) return;
+  // Also include anything currently typed in the "add new" field if the user clicked Speichern directly
+  const pendingInput = document.getElementById('ing-new-input');
+  if (pendingInput && pendingInput.value.trim()) {
+    ingDraft.push(pendingInput.value.trim());
+  }
+
+  const newZutaten = ingDraft.map(formatIngForMarkdown).filter(Boolean);
+  if (!newZutaten.length) {
+    showToast('Mindestens eine Zutat behalten', 2400);
+    return;
+  }
+
+  const slug = activeRecipe.slug;
+  const baseHash = activeRecipe._serverIngHash || hashZutaten(activeRecipe.zutaten);
+  activeRecipe.zutaten = newZutaten;
+  activeRecipe._search = buildSearchString(activeRecipe);
+  ingOverrides[slug] = { baseHash, zutaten: newZutaten };
+  saveJSON('rezepte_ing_overrides', ingOverrides);
+
+  isEditingIngredients = false;
+  ingDraft = [];
+  drawModal();
+  updateNavBadges();
+  if (activeView === 'einkaufsliste') renderShoppingList();
+
+  const token = getGhToken();
+  if (!token) {
+    showToast('Zutaten lokal gespeichert – für .md-Sync Token in ⚙ aktivieren', 3400);
+    return;
+  }
+
+  showToast('Speichere Zutaten in .md & auf GitHub…', 2200);
+  try {
+    await commitIngredientsChangeToGitHub(token, slug, newZutaten);
+    showToast('Zutaten in .md & auf GitHub gespeichert ✓', 3000);
+  } catch (err) {
+    console.error('GitHub ingredients sync failed:', err);
+    showToast(`Lokal gespeichert – GitHub-Sync fehlgeschlagen (${err.message})`, 4200);
+  }
+}
+
 function changePortions(delta) {
   const next = Math.max(1, Math.min(24, Math.round(baseServings * currentScale) + delta));
   currentScale = next / baseServings;
@@ -360,10 +548,67 @@ function drawModal() {
   if (r.total && !r.prep && !r.cook) metaParts.push(`Gesamtzeit ${r.total} Min.`);
   if (r.kcal) metaParts.push(`${r.kcal} kcal / Portion`);
 
-  const ingHtml = (r.zutaten || []).map(z => {
-    if (z.startsWith('### ')) return `<li class="subhead">${esc(z.slice(4))}</li>`;
-    return `<li><label><input type="checkbox" onchange="this.closest('li').classList.toggle('done', this.checked)" /><span>${mdInline(scaleLine(z, currentScale))}</span></label></li>`;
-  }).join('');
+  let ingSectionHtml = '';
+  if (isEditingIngredients) {
+    const rowsHtml = ingDraft.map((line, i) => {
+      const isSub = line.trim().startsWith('### ');
+      return `
+        <div class="ing-edit-row${isSub ? ' is-subhead' : ''}">
+          <input
+            type="text"
+            class="ing-edit-input"
+            value="${esc(line)}"
+            oninput="updateIngDraftItem(${i}, this.value)"
+            aria-label="Zutat ${i + 1}"
+          />
+          <button type="button" class="ing-del-btn" onclick="deleteIngDraftItem(${i})" title="Zutat löschen" aria-label="Zutat löschen">×</button>
+        </div>
+      `;
+    }).join('');
+
+    ingSectionHtml = `
+      <div class="sec-head">
+        <h2>Zutaten</h2>
+        <span class="ing-edit-note" style="margin:0;">Basis: ${baseServings} Port.</span>
+      </div>
+      <div class="ing-edit-note">Einzeln bearbeiten, mit × löschen oder unten hinzufügen. Speichert direkt in der .md-Datei.</div>
+      <div class="ing-edit-list">${rowsHtml}</div>
+      <div class="ing-add-row">
+        <input
+          id="ing-new-input"
+          type="text"
+          class="ing-edit-input"
+          placeholder="Neue Zutat (z. B. 200 g Sahne)…"
+          onkeydown="if (event.key === 'Enter') { event.preventDefault(); addIngDraftItem(); }"
+        />
+        <button type="button" class="mono-btn sm" onclick="addIngDraftItem()">+ Hinzufügen</button>
+      </div>
+      <div class="ing-edit-actions">
+        <button type="button" class="mono-btn sm" onclick="cancelEditIngredients()">Abbrechen</button>
+        <button type="button" class="mono-btn sm primary" onclick="saveActiveRecipeIngredients()">Speichern</button>
+      </div>
+    `;
+  } else {
+    const ingHtml = (r.zutaten || []).map(z => {
+      if (z.startsWith('### ')) return `<li class="subhead">${esc(z.slice(4))}</li>`;
+      return `<li><label><input type="checkbox" onchange="this.closest('li').classList.toggle('done', this.checked)" /><span>${mdInline(scaleLine(z, currentScale))}</span></label></li>`;
+    }).join('');
+
+    ingSectionHtml = `
+      <div class="sec-head">
+        <h2>Zutaten</h2>
+        <div class="sec-head-actions">
+          <button type="button" class="ing-edit-btn" onclick="startEditIngredients()" title="Zutaten bearbeiten, löschen oder hinzufügen">Bearbeiten</button>
+          <span class="scaler">
+            <button onclick="changePortions(-1)" aria-label="Weniger">−</button>
+            <span>${shownPortions} Port.</span>
+            <button onclick="changePortions(1)" aria-label="Mehr">+</button>
+          </span>
+        </div>
+      </div>
+      <ul class="ing-list">${ingHtml}</ul>
+    `;
+  }
 
   let stepIdx = 0;
   const stepHtml = (r.schritte || []).map(s => {
@@ -392,17 +637,7 @@ function drawModal() {
     <img class="article-hero" src="${r.img}" alt="${esc(r.titel)}" />
 
     <div class="cook-grid">
-      <section>
-        <div class="sec-head">
-          <h2>Zutaten</h2>
-          <span class="scaler">
-            <button onclick="changePortions(-1)" aria-label="Weniger">−</button>
-            <span>${shownPortions} Port.</span>
-            <button onclick="changePortions(1)" aria-label="Mehr">+</button>
-          </span>
-        </div>
-        <ul class="ing-list">${ingHtml}</ul>
-      </section>
+      <section>${ingSectionHtml}</section>
 
       <section>
         <div class="sec-head"><h2>Zubereitung</h2></div>
@@ -1445,12 +1680,25 @@ updateSyncIndicator();
 fetch('data/recipes.json')
   .then(res => res.json())
   .then(data => {
+    let ingOverridesDirty = false;
     allRecipes = data.map(r => {
       const mergedCat = catOverrides[r.slug] || r.kategorie;
-      const item = { ...r, kategorie: mergedCat };
+      const serverIngHash = hashZutaten(r.zutaten);
+      let mergedZutaten = r.zutaten;
+      const ov = ingOverrides[r.slug];
+      if (ov && Array.isArray(ov.zutaten)) {
+        if (ov.baseHash === serverIngHash && hashZutaten(ov.zutaten) !== serverIngHash) {
+          mergedZutaten = ov.zutaten;
+        } else {
+          delete ingOverrides[r.slug];
+          ingOverridesDirty = true;
+        }
+      }
+      const item = { ...r, kategorie: mergedCat, zutaten: mergedZutaten, _serverIngHash: serverIngHash };
       item._search = buildSearchString(item);
       return item;
     });
+    if (ingOverridesDirty) saveJSON('rezepte_ing_overrides', ingOverrides);
     ensureWeekPlan();
     renderTabs();
     renderGrid();

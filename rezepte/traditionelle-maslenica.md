@@ -19,8 +19,8 @@ fett_g: null
 bild: "Bilder/traditionelle-maslenica.jpg"
 bild_drive_id: "1gj4D0lrsnUJ2Sq7SEM-S1dqWpoygxHcx"
 bild_typ: "original"
-quelle_url: "https://prijatno.ai.studio/"
-quelle_plattform: "prijatno.ai.studio"
+quelle_url: "https://www.coolinarika.com/recept/maslenica-4b1fe7e2-6497-11eb-bc1c-0242ac120085"
+quelle_plattform: "Coolinarika"
 hinzugefuegt: "2026-12-12"
 anpassungen: "Keine"
 ---
@@ -39,7 +39,7 @@ anpassungen: "Keine"
 | **Vorbereitung** | 45 Min. |
 | **Kochzeit** | 40 Min. |
 | **Gesamtzeit** | 85 Min. |
-| **Quelle** | [prijatno.ai.studio](https://prijatno.ai.studio/) |
+| **Quelle** | [Coolinarika](https://www.coolinarika.com/recept/maslenica-4b1fe7e2-6497-11eb-bc1c-0242ac120085) |
 | **Bild in Drive** | [traditionelle-maslenica.jpg](https://drive.google.com/file/d/1gj4D0lrsnUJ2Sq7SEM-S1dqWpoygxHcx/view) |
 
 ---

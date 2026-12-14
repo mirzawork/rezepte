@@ -19,8 +19,8 @@ fett_g: null
 bild: "Bilder/klassisches-langos-grundrezept.jpg"
 bild_drive_id: "1xs_ihfWA4W81JEJcXt4I73fHe7H26pMS"
 bild_typ: "original"
-quelle_url: "https://prijatno.ai.studio/"
-quelle_plattform: "prijatno.ai.studio"
+quelle_url: "https://www.gutekueche.at/langos-grundrezept-rezept-4916"
+quelle_plattform: "GuteKueche.at"
 hinzugefuegt: "2026-12-12"
 anpassungen: "Keine"
 ---
@@ -39,7 +39,7 @@ anpassungen: "Keine"
 | **Vorbereitung** | 20 Min. |
 | **Kochzeit** | 35 Min. |
 | **Gesamtzeit** | 55 Min. |
-| **Quelle** | [prijatno.ai.studio](https://prijatno.ai.studio/) |
+| **Quelle** | [GuteKueche.at](https://www.gutekueche.at/langos-grundrezept-rezept-4916) |
 | **Bild in Drive** | [klassisches-langos-grundrezept.jpg](https://drive.google.com/file/d/1xs_ihfWA4W81JEJcXt4I73fHe7H26pMS/view) |
 
 ---

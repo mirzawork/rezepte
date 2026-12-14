@@ -19,8 +19,8 @@ fett_g: null
 bild: "Bilder/rindergulasch-im-topf.jpg"
 bild_drive_id: "1S8M7Wv8fWw201lOjk69gQEwfp7i4AQWq"
 bild_typ: "original"
-quelle_url: "https://prijatno.ai.studio/"
-quelle_plattform: "prijatno.ai.studio"
+quelle_url: null
+quelle_plattform: "Eigene Sammlung"
 hinzugefuegt: "2026-12-12"
 anpassungen: "Keine"
 ---
@@ -39,7 +39,7 @@ anpassungen: "Keine"
 | **Vorbereitung** | 20 Min. |
 | **Kochzeit** | 100 Min. |
 | **Gesamtzeit** | 120 Min. |
-| **Quelle** | [prijatno.ai.studio](https://prijatno.ai.studio/) |
+| **Quelle** | Eigene Sammlung |
 | **Bild in Drive** | [rindergulasch-im-topf.jpg](https://drive.google.com/file/d/1S8M7Wv8fWw201lOjk69gQEwfp7i4AQWq/view) |
 
 ---

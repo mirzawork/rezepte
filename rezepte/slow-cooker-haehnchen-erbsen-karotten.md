@@ -19,8 +19,8 @@ fett_g: null
 bild: "Bilder/slow-cooker-haehnchen-erbsen-karotten.jpg"
 bild_drive_id: "1v7Bs-TBNoGF4S9lJLMNo8n0tdCksBDEg"
 bild_typ: "original"
-quelle_url: "https://prijatno.ai.studio/"
-quelle_plattform: "prijatno.ai.studio"
+quelle_url: "https://simplehomeedit.com/recipe/slow-cooked-chicken-with-peas-carrots-and-gravy/"
+quelle_plattform: "Simple Home Edit"
 hinzugefuegt: "2026-12-12"
 anpassungen: "Keine"
 ---
@@ -39,7 +39,7 @@ anpassungen: "Keine"
 | **Vorbereitung** | 15 Min. |
 | **Kochzeit** | 240 Min. |
 | **Gesamtzeit** | 255 Min. |
-| **Quelle** | [prijatno.ai.studio](https://prijatno.ai.studio/) |
+| **Quelle** | [Simple Home Edit](https://simplehomeedit.com/recipe/slow-cooked-chicken-with-peas-carrots-and-gravy/) |
 | **Bild in Drive** | [slow-cooker-haehnchen-erbsen-karotten.jpg](https://drive.google.com/file/d/1v7Bs-TBNoGF4S9lJLMNo8n0tdCksBDEg/view) |
 
 ---

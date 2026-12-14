@@ -20,8 +20,8 @@ fett_g: null
 bild: "Bilder/fluffige-grillbrote-knoblauchbutter.jpg"
 bild_drive_id: "1AQqPudos6U7NsLc1jMVWNWibDJP7iOV-"
 bild_typ: "original"
-quelle_url: "https://prijatno.ai.studio/"
-quelle_plattform: "prijatno.ai.studio"
+quelle_url: null
+quelle_plattform: "Eigene Sammlung"
 hinzugefuegt: "2026-12-12"
 anpassungen: "Keine"
 ---
@@ -40,7 +40,7 @@ anpassungen: "Keine"
 | **Vorbereitung** | 30 Min. |
 | **Kochzeit** | 6 Min. |
 | **Gesamtzeit** | 36 Min. |
-| **Quelle** | [prijatno.ai.studio](https://prijatno.ai.studio/) |
+| **Quelle** | Eigene Sammlung |
 | **Bild in Drive** | [fluffige-grillbrote-knoblauchbutter.jpg](https://drive.google.com/file/d/1AQqPudos6U7NsLc1jMVWNWibDJP7iOV-/view) |
 
 ---

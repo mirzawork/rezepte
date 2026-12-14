@@ -19,8 +19,8 @@ fett_g: null
 bild: "Bilder/slow-cooker-pulled-beef-kartoffelstampf.jpg"
 bild_drive_id: "10WtQcO3qDe9IFfHOI0kqN9y4Z4xKtIPp"
 bild_typ: "original"
-quelle_url: "https://prijatno.ai.studio/"
-quelle_plattform: "prijatno.ai.studio"
+quelle_url: "https://www.tiktok.com/@byolyvv"
+quelle_plattform: "TikTok · @byolyvv"
 hinzugefuegt: "2026-12-12"
 anpassungen: "Keine"
 ---
@@ -39,7 +39,7 @@ anpassungen: "Keine"
 | **Vorbereitung** | 20 Min. |
 | **Kochzeit** | 480 Min. |
 | **Gesamtzeit** | 500 Min. |
-| **Quelle** | [prijatno.ai.studio](https://prijatno.ai.studio/) |
+| **Quelle** | [TikTok · @byolyvv](https://www.tiktok.com/@byolyvv) |
 | **Bild in Drive** | [slow-cooker-pulled-beef-kartoffelstampf.jpg](https://drive.google.com/file/d/10WtQcO3qDe9IFfHOI0kqN9y4Z4xKtIPp/view) |
 
 ---

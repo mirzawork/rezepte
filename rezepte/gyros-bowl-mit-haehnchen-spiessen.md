@@ -21,8 +21,8 @@ fett_g: null
 bild: "Bilder/gyros-bowl-mit-haehnchen-spiessen.jpg"
 bild_drive_id: "1lcXV0C9N3iDDA1m4xoC90TpaW_U5Yqee"
 bild_typ: "original"
-quelle_url: "https://prijatno.ai.studio/"
-quelle_plattform: "prijatno.ai.studio"
+quelle_url: null
+quelle_plattform: "Eigene Sammlung"
 hinzugefuegt: "2026-12-12"
 anpassungen: "Keine"
 ---
@@ -41,7 +41,7 @@ anpassungen: "Keine"
 | **Vorbereitung** | 30 Min. |
 | **Kochzeit** | 40 Min. |
 | **Gesamtzeit** | 70 Min. |
-| **Quelle** | [prijatno.ai.studio](https://prijatno.ai.studio/) |
+| **Quelle** | Eigene Sammlung |
 | **Bild in Drive** | [gyros-bowl-mit-haehnchen-spiessen.jpg](https://drive.google.com/file/d/1lcXV0C9N3iDDA1m4xoC90TpaW_U5Yqee/view) |
 
 ---

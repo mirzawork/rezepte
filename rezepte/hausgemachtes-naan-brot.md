@@ -20,8 +20,8 @@ fett_g: null
 bild: "Bilder/hausgemachtes-naan-brot.jpg"
 bild_drive_id: "1UC_O4TC3uWgnFqQUSQqDWD6PMW6JdWna"
 bild_typ: "original"
-quelle_url: "https://prijatno.ai.studio/"
-quelle_plattform: "prijatno.ai.studio"
+quelle_url: null
+quelle_plattform: "Eigene Sammlung"
 hinzugefuegt: "2026-12-12"
 anpassungen: "Keine"
 ---
@@ -40,7 +40,7 @@ anpassungen: "Keine"
 | **Vorbereitung** | 15 Min. |
 | **Kochzeit** | 20 Min. |
 | **Gesamtzeit** | 35 Min. |
-| **Quelle** | [prijatno.ai.studio](https://prijatno.ai.studio/) |
+| **Quelle** | Eigene Sammlung |
 | **Bild in Drive** | [hausgemachtes-naan-brot.jpg](https://drive.google.com/file/d/1UC_O4TC3uWgnFqQUSQqDWD6PMW6JdWna/view) |
 
 ---

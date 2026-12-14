@@ -20,8 +20,8 @@ fett_g: null
 bild: "Bilder/gesundes-bananen-eis-am-stiel.jpg"
 bild_drive_id: "1VUWIUMJCmiQJ-H3LA9w-z5TrS_NGzsR3"
 bild_typ: "original"
-quelle_url: "https://prijatno.ai.studio/"
-quelle_plattform: "prijatno.ai.studio"
+quelle_url: "https://backen-mit-spass.de/dessert/eis-sorbets/1346-erdnuss-schoko-bananen-eis-am-stiel"
+quelle_plattform: "Backen mit Spaß"
 hinzugefuegt: "2026-12-12"
 anpassungen: "Keine"
 ---
@@ -40,7 +40,7 @@ anpassungen: "Keine"
 | **Vorbereitung** | 10 Min. |
 | **Kochzeit** | 240 Min. |
 | **Gesamtzeit** | 250 Min. |
-| **Quelle** | [prijatno.ai.studio](https://prijatno.ai.studio/) |
+| **Quelle** | [Backen mit Spaß](https://backen-mit-spass.de/dessert/eis-sorbets/1346-erdnuss-schoko-bananen-eis-am-stiel) |
 | **Bild in Drive** | [gesundes-bananen-eis-am-stiel.jpg](https://drive.google.com/file/d/1VUWIUMJCmiQJ-H3LA9w-z5TrS_NGzsR3/view) |
 
 ---

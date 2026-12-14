@@ -20,8 +20,8 @@ fett_g: null
 bild: "Bilder/smashed-potatoes-sauerrahm-dip.jpg"
 bild_drive_id: "1qYJaSpkYt5XCBfh38NrfvLYKnlV5iE80"
 bild_typ: "original"
-quelle_url: "https://prijatno.ai.studio/"
-quelle_plattform: "prijatno.ai.studio"
+quelle_url: "https://www.tasteoftravel.at/smashed-potatoes/"
+quelle_plattform: "Taste of Travel"
 hinzugefuegt: "2026-12-12"
 anpassungen: "Keine"
 ---
@@ -40,7 +40,7 @@ anpassungen: "Keine"
 | **Vorbereitung** | 15 Min. |
 | **Kochzeit** | 55 Min. |
 | **Gesamtzeit** | 70 Min. |
-| **Quelle** | [prijatno.ai.studio](https://prijatno.ai.studio/) |
+| **Quelle** | [Taste of Travel](https://www.tasteoftravel.at/smashed-potatoes/) |
 | **Bild in Drive** | [smashed-potatoes-sauerrahm-dip.jpg](https://drive.google.com/file/d/1qYJaSpkYt5XCBfh38NrfvLYKnlV5iE80/view) |
 
 ---

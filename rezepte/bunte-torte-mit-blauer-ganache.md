@@ -19,8 +19,8 @@ fett_g: null
 bild: "Bilder/bunte-torte-mit-blauer-ganache.jpg"
 bild_drive_id: "1r9NiHZykGh_XGVuQ5cxydwjZkSmq_Z7o"
 bild_typ: "original"
-quelle_url: "https://prijatno.ai.studio/"
-quelle_plattform: "prijatno.ai.studio"
+quelle_url: null
+quelle_plattform: "Eigene Sammlung"
 hinzugefuegt: "2026-12-12"
 anpassungen: "Keine"
 ---
@@ -39,7 +39,7 @@ anpassungen: "Keine"
 | **Vorbereitung** | 60 Min. |
 | **Kochzeit** | 20 Min. |
 | **Gesamtzeit** | 80 Min. |
-| **Quelle** | [prijatno.ai.studio](https://prijatno.ai.studio/) |
+| **Quelle** | Eigene Sammlung |
 | **Bild in Drive** | [bunte-torte-mit-blauer-ganache.jpg](https://drive.google.com/file/d/1r9NiHZykGh_XGVuQ5cxydwjZkSmq_Z7o/view) |
 
 ---

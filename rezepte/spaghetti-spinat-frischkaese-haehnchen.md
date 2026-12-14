@@ -19,8 +19,8 @@ fett_g: null
 bild: "Bilder/spaghetti-spinat-frischkaese-haehnchen.jpg"
 bild_drive_id: "1YyS57Np0JHcVlMWSbBSe9cHN9UYhd6Ch"
 bild_typ: "original"
-quelle_url: "https://prijatno.ai.studio/"
-quelle_plattform: "prijatno.ai.studio"
+quelle_url: "https://www.verenas-welt.com/spaghetti-in-cremiger-spinat-frischkaesesauce-und-haehnchenbrust/"
+quelle_plattform: "Verenas Welt"
 hinzugefuegt: "2026-12-12"
 anpassungen: "Keine"
 ---
@@ -39,7 +39,7 @@ anpassungen: "Keine"
 | **Vorbereitung** | 15 Min. |
 | **Kochzeit** | 20 Min. |
 | **Gesamtzeit** | 35 Min. |
-| **Quelle** | [prijatno.ai.studio](https://prijatno.ai.studio/) |
+| **Quelle** | [Verenas Welt](https://www.verenas-welt.com/spaghetti-in-cremiger-spinat-frischkaesesauce-und-haehnchenbrust/) |
 | **Bild in Drive** | [spaghetti-spinat-frischkaese-haehnchen.jpg](https://drive.google.com/file/d/1YyS57Np0JHcVlMWSbBSe9cHN9UYhd6Ch/view) |
 
 ---

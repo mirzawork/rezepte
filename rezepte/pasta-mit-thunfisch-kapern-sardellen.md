@@ -20,8 +20,8 @@ fett_g: null
 bild: "Bilder/pasta-mit-thunfisch-kapern-sardellen.jpg"
 bild_drive_id: "1dWJo091FHa-j8rYRe5lu0-G6Xc6DvEw4"
 bild_typ: "original"
-quelle_url: "https://prijatno.ai.studio/"
-quelle_plattform: "prijatno.ai.studio"
+quelle_url: null
+quelle_plattform: "Eigene Sammlung"
 hinzugefuegt: "2026-12-12"
 anpassungen: "Tassen-Angaben ins metrische System (ml / g) umgerechnet"
 ---
@@ -40,7 +40,7 @@ anpassungen: "Tassen-Angaben ins metrische System (ml / g) umgerechnet"
 | **Vorbereitung** | 5 Min. |
 | **Kochzeit** | 25 Min. |
 | **Gesamtzeit** | 30 Min. |
-| **Quelle** | [prijatno.ai.studio](https://prijatno.ai.studio/) |
+| **Quelle** | Eigene Sammlung |
 | **Bild in Drive** | [pasta-mit-thunfisch-kapern-sardellen.jpg](https://drive.google.com/file/d/1dWJo091FHa-j8rYRe5lu0-G6Xc6DvEw4/view) |
 
 ---
